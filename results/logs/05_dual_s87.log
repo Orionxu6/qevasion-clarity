@@ -1,0 +1,11 @@
+[18:14:29] device: cuda NVIDIA GeForce RTX 4070
+Some weights of RobertaModel were not initialized from the model checkpoint at roberta-base and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+~/nlp/qevasion-clarity/src/roberta.py:213: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step(); opt.zero_grad()
+[18:15:08] [qevasion_dual_s87] epoch 1: loss 2.9201 val {'clarity': 0.3470168427062517, 'evasion': 0.05213424568263278} (35s)
+[18:15:43] [qevasion_dual_s87] epoch 2: loss 2.5278 val {'clarity': 0.6158620590410966, 'evasion': 0.26338195397209385} (35s)
+[18:16:19] [qevasion_dual_s87] epoch 3: loss 2.2157 val {'clarity': 0.600562913825109, 'evasion': 0.2862450528255611} (35s)
+[18:16:54] [qevasion_dual_s87] epoch 4: loss 1.9269 val {'clarity': 0.6102688611484122, 'evasion': 0.3084372752571552} (35s)
+[18:17:29] [qevasion_dual_s87] epoch 5: loss 1.6841 val {'clarity': 0.5951562421796773, 'evasion': 0.313124416895549} (35s)
+[18:17:32] [qevasion_dual_s87] TEST clarity macro-F1 0.5637 evasion macro-F1 0.2874 clarity_via_evasion macro-F1 0.5130

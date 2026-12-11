@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.pkl
+*.pyc
+data_raw/
+results/data/*.jsonl
+results/models/
+setup.log
+smoke.log
+.DS_Store

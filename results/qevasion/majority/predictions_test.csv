@@ -1,0 +1,309 @@
+uid,gold,pred,p_Clear Reply,p_Ambivalent,p_Clear Non-Reply
+test-0,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-1,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-2,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-3,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-4,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-5,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-6,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-7,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-8,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-9,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-10,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-11,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-12,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-13,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-14,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-15,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-16,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-17,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-18,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-19,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-20,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-21,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-22,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-23,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-24,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-25,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-26,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-27,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-28,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-29,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-30,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-31,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-32,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-33,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-34,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-35,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-36,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-37,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-38,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-39,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-40,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-41,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-42,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-43,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-44,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-45,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-46,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-47,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-48,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-49,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-50,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-51,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-52,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-53,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-54,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-55,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-56,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-57,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-58,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-59,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-60,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-61,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-62,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-63,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-64,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-65,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-66,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-67,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-68,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-69,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-70,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-71,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-72,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-73,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-74,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-75,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-76,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-77,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-78,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-79,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-80,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-81,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-82,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-83,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-84,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-85,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-86,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-87,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-88,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-89,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-90,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-91,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-92,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-93,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-94,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-95,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-96,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-97,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-98,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-99,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-100,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-101,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-102,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-103,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-104,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-105,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-106,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-107,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-108,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-109,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-110,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-111,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-112,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-113,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-114,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-115,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-116,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-117,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-118,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-119,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-120,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-121,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-122,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-123,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-124,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-125,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-126,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-127,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-128,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-129,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-130,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-131,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-132,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-133,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-134,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-135,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-136,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-137,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-138,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-139,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-140,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-141,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-142,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-143,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-144,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-145,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-146,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-147,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-148,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-149,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-150,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-151,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-152,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-153,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-154,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-155,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-156,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-157,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-158,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-159,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-160,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-161,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-162,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-163,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-164,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-165,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-166,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-167,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-168,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-169,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-170,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-171,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-172,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-173,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-174,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-175,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-176,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-177,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-178,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-179,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-180,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-181,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-182,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-183,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-184,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-185,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-186,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-187,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-188,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-189,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-190,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-191,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-192,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-193,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-194,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-195,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-196,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-197,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-198,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-199,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-200,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-201,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-202,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-203,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-204,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-205,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-206,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-207,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-208,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-209,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-210,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-211,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-212,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-213,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-214,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-215,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-216,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-217,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-218,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-219,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-220,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-221,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-222,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-223,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-224,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-225,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-226,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-227,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-228,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-229,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-230,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-231,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-232,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-233,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-234,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-235,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-236,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-237,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-238,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-239,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-240,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-241,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-242,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-243,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-244,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-245,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-246,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-247,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-248,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-249,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-250,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-251,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-252,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-253,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-254,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-255,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-256,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-257,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-258,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-259,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-260,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-261,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-262,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-263,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-264,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-265,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-266,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-267,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-268,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-269,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-270,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-271,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-272,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-273,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-274,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-275,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-276,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-277,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-278,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-279,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-280,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-281,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-282,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-283,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-284,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-285,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-286,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-287,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-288,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-289,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-290,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-291,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-292,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-293,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-294,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-295,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-296,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-297,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-298,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-299,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-300,Clear Non-Reply,Ambivalent,0.0,1.0,0.0
+test-301,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-302,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-303,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-304,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-305,Clear Reply,Ambivalent,0.0,1.0,0.0
+test-306,Ambivalent,Ambivalent,0.0,1.0,0.0
+test-307,Clear Reply,Ambivalent,0.0,1.0,0.0

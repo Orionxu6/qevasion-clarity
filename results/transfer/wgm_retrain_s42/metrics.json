@@ -1,0 +1,75 @@
+{
+  "config": {
+    "seed": 42,
+    "model_name": "roberta-base",
+    "max_length": 512,
+    "lr": 2e-05,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "epochs": 2,
+    "patience": 2,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "dropout": 0.1,
+    "fp16": true
+  },
+  "train_info": {
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.23029735563372056,
+        "val_select": 0.967999871999488,
+        "val_f1_refusal": 0.967999871999488,
+        "secs": 106.7
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.07785026189761185,
+        "val_select": 0.9759984639016897,
+        "val_f1_refusal": 0.9759984639016897,
+        "secs": 106.3
+      }
+    ],
+    "best_val_select": 0.9759984639016897,
+    "train_secs": 213.5,
+    "best_epoch": 2,
+    "peak_gpu_mem_gb": 4.05,
+    "truncated_share_train": 0.33066666666666666,
+    "hidden_size": 768,
+    "effective_batch": 16
+  },
+  "test": {
+    "accuracy": 0.9011627906976745,
+    "macro_precision": 0.8819811571517174,
+    "macro_recall": 0.9169592456757922,
+    "macro_f1": 0.89333309986269,
+    "per_class": {
+      "compliance": {
+        "precision": 0.9795918367346939,
+        "recall": 0.8712186689714779,
+        "f1": 0.9222323879231473,
+        "support": 1157
+      },
+      "refusal": {
+        "precision": 0.784370477568741,
+        "recall": 0.9626998223801065,
+        "f1": 0.8644338118022329,
+        "support": 563
+      }
+    },
+    "confusion_matrix": [
+      [
+        1008,
+        149
+      ],
+      [
+        21,
+        542
+      ]
+    ],
+    "labels": [
+      "compliance",
+      "refusal"
+    ]
+  }
+}

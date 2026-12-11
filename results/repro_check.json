@@ -1,0 +1,8 @@
+{
+  "tfidf_best": "tfidf_ng12_bal",
+  "tfidf_run1": 0.42076522714252634,
+  "tfidf_run2": 0.42076522714252634,
+  "roberta_single_s42_run1": 0.5798597122624195,
+  "roberta_single_s42_run2": 0.5835462914815506,
+  "note": "run2 is a fresh run in a separate copy; GPU kernels are not bit-deterministic"
+}

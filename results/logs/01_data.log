@@ -1,0 +1,6 @@
+[17:58:14] loading ailsntua/QEvasion from HuggingFace
+[17:58:20] train: 3448 rows, missing clarity 0, missing evasion 0, dup 76
+[17:58:20] test: 308 rows, missing clarity 0, missing evasion 0, dup 0
+[17:58:20] QEvasion splits: {'train': 2926, 'val': 522, 'test': 308}; title overlap {'train_val': 0, 'trainfull_test': 39, 'trainfull_test_rows_in_shared_interviews': 118, 'title_based_n_groups_trainfull': 175, 'largest_title_group_rows': 1626, 'n_groups': {'train': 243, 'val': 44, 'test': 56}}
+[17:58:20] loading WildGuardMix from local parquet: ['~/nlp/qevasion-clarity/data_raw/wildguardmix/train/wildguard_train.parquet', '~/nlp/qevasion-clarity/data_raw/wildguardmix/test/wildguard_test.parquet']
+[17:58:20] WildGuardMix splits: {'train': 9000, 'val': 1000, 'test': 1720}

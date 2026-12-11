@@ -1,0 +1,409 @@
+{
+  "by_length": [
+    {
+      "model": "TF-IDF",
+      "bin": "≤128",
+      "n": 51,
+      "error_rate": 0.5882352941176471,
+      "macro_f1": 0.406468869883504,
+      "share_ambivalent": 0.49019607843137253
+    },
+    {
+      "model": "TF-IDF",
+      "bin": "129–256",
+      "n": 60,
+      "error_rate": 0.6,
+      "macro_f1": 0.3060313834961722,
+      "share_ambivalent": 0.6166666666666667
+    },
+    {
+      "model": "TF-IDF",
+      "bin": "257–512",
+      "n": 97,
+      "error_rate": 0.4742268041237113,
+      "macro_f1": 0.27999251356915594,
+      "share_ambivalent": 0.6701030927835051
+    },
+    {
+      "model": "TF-IDF",
+      "bin": ">512",
+      "n": 100,
+      "error_rate": 0.27,
+      "macro_f1": 0.35721925133689836,
+      "share_ambivalent": 0.79
+    },
+    {
+      "model": "RoBERTa-single-s87",
+      "bin": "≤128",
+      "n": 51,
+      "error_rate": 0.39215686274509803,
+      "macro_f1": 0.6027253668763102,
+      "share_ambivalent": 0.49019607843137253
+    },
+    {
+      "model": "RoBERTa-single-s87",
+      "bin": "129–256",
+      "n": 60,
+      "error_rate": 0.38333333333333336,
+      "macro_f1": 0.5502645502645502,
+      "share_ambivalent": 0.6166666666666667
+    },
+    {
+      "model": "RoBERTa-single-s87",
+      "bin": "257–512",
+      "n": 97,
+      "error_rate": 0.29896907216494845,
+      "macro_f1": 0.5367521367521367,
+      "share_ambivalent": 0.6701030927835051
+    },
+    {
+      "model": "RoBERTa-single-s87",
+      "bin": ">512",
+      "n": 100,
+      "error_rate": 0.22,
+      "macro_f1": 0.37069767441860463,
+      "share_ambivalent": 0.79
+    },
+    {
+      "model": "RoBERTa-chunk-s42",
+      "bin": "≤128",
+      "n": 51,
+      "error_rate": 0.23529411764705882,
+      "macro_f1": 0.77,
+      "share_ambivalent": 0.49019607843137253
+    },
+    {
+      "model": "RoBERTa-chunk-s42",
+      "bin": "129–256",
+      "n": 60,
+      "error_rate": 0.35,
+      "macro_f1": 0.6075036075036074,
+      "share_ambivalent": 0.6166666666666667
+    },
+    {
+      "model": "RoBERTa-chunk-s42",
+      "bin": "257–512",
+      "n": 97,
+      "error_rate": 0.4329896907216495,
+      "macro_f1": 0.4793103448275862,
+      "share_ambivalent": 0.6701030927835051
+    },
+    {
+      "model": "RoBERTa-chunk-s42",
+      "bin": ">512",
+      "n": 100,
+      "error_rate": 0.23,
+      "macro_f1": 0.4260651629072682,
+      "share_ambivalent": 0.79
+    }
+  ],
+  "len_correct_vs_error": {
+    "correct_median": 417.0,
+    "error_median": 310.0,
+    "correct_mean": 444.9906542056075,
+    "error_mean": 360.36170212765956
+  },
+  "direction_lengths": {
+    "Clear Reply -> Clear Reply": {
+      "n": 24,
+      "median_tokens": 202.0
+    },
+    "Clear Reply -> Ambivalent": {
+      "n": 51,
+      "median_tokens": 404.0
+    },
+    "Clear Reply -> Clear Non-Reply": {
+      "n": 4,
+      "median_tokens": 175.0
+    },
+    "Ambivalent -> Clear Reply": {
+      "n": 17,
+      "median_tokens": 192.0
+    },
+    "Ambivalent -> Ambivalent": {
+      "n": 176,
+      "median_tokens": 442.5
+    },
+    "Ambivalent -> Clear Non-Reply": {
+      "n": 13,
+      "median_tokens": 157.0
+    },
+    "Clear Non-Reply -> Ambivalent": {
+      "n": 9,
+      "median_tokens": 172.0
+    },
+    "Clear Non-Reply -> Clear Non-Reply": {
+      "n": 14,
+      "median_tokens": 119.5
+    }
+  },
+  "recall_precision": [
+    {
+      "model": "majority",
+      "recall_Clear Reply": 0.0,
+      "recall_Ambivalent": 1.0,
+      "recall_Clear Non-Reply": 0.0,
+      "precision_Clear Reply": 0.0,
+      "precision_Ambivalent": 0.6688311688311688,
+      "precision_Clear Non-Reply": 0.0
+    },
+    {
+      "model": "TF-IDF",
+      "recall_Clear Reply": 0.27848101265822783,
+      "recall_Ambivalent": 0.6796116504854369,
+      "recall_Clear Non-Reply": 0.30434782608695654,
+      "precision_Clear Reply": 0.25882352941176473,
+      "precision_Ambivalent": 0.7,
+      "precision_Clear Non-Reply": 0.30434782608695654
+    },
+    {
+      "model": "RoBERTa-single",
+      "recall_Clear Reply": 0.3881856540084388,
+      "recall_Ambivalent": 0.7993527508090614,
+      "recall_Clear Non-Reply": 0.5797101449275363,
+      "precision_Clear Reply": 0.5228373070247557,
+      "precision_Ambivalent": 0.755979115247056,
+      "precision_Clear Non-Reply": 0.45081640780565513
+    },
+    {
+      "model": "RoBERTa-single_cw",
+      "recall_Clear Reply": 0.5316455696202531,
+      "recall_Ambivalent": 0.6601941747572816,
+      "recall_Clear Non-Reply": 0.6521739130434783,
+      "precision_Clear Reply": 0.44680851063829785,
+      "precision_Ambivalent": 0.7640449438202247,
+      "precision_Clear Non-Reply": 0.4166666666666667
+    },
+    {
+      "model": "RoBERTa-dual",
+      "recall_Clear Reply": 0.5232067510548523,
+      "recall_Ambivalent": 0.7427184466019418,
+      "recall_Clear Non-Reply": 0.536231884057971,
+      "precision_Clear Reply": 0.4924090119361899,
+      "precision_Ambivalent": 0.7689092499017264,
+      "precision_Clear Non-Reply": 0.49484126984126986
+    },
+    {
+      "model": "RoBERTa-chunk",
+      "recall_Clear Reply": 0.5316455696202531,
+      "recall_Ambivalent": 0.7427184466019418,
+      "recall_Clear Non-Reply": 0.6521739130434783,
+      "precision_Clear Reply": 0.5,
+      "precision_Ambivalent": 0.7727272727272727,
+      "precision_Clear Non-Reply": 0.5769230769230769
+    }
+  ],
+  "cases": [
+    {
+      "uid": "test-212",
+      "error_type": "隐式回答",
+      "gold": "Ambivalent",
+      "evasion_gold": "Implicit",
+      "annotators": [
+        "Implicit",
+        "Implicit",
+        "Implicit"
+      ],
+      "pred": "Clear Reply",
+      "p_Clear Reply": 0.946,
+      "p_Ambivalent": 0.047,
+      "p_Clear Non-Reply": 0.006,
+      "tfidf_pred": "Clear Reply",
+      "tfidf_vs": "Ambivalent",
+      "tfidf_margin": 0.388,
+      "tfidf_top_ngrams": "sometime (+0.117); next year (+0.085); sometime next (+0.065); would (+0.052); would say (+0.045)",
+      "tok_len": 21,
+      "question": "Will it happen in the next months?"
+    },
+    {
+      "uid": "test-119",
+      "error_type": "标签边界模糊（多子问题共享回答）",
+      "gold": "Ambivalent",
+      "evasion_gold": "Implicit",
+      "annotators": [
+        "Implicit",
+        "Implicit",
+        "Implicit"
+      ],
+      "pred": "Clear Reply",
+      "p_Clear Reply": 0.693,
+      "p_Ambivalent": 0.303,
+      "p_Clear Non-Reply": 0.005,
+      "tfidf_pred": "Clear Reply",
+      "tfidf_vs": "Ambivalent",
+      "tfidf_margin": 0.501,
+      "tfidf_top_ngrams": "yes (+0.254); sep because (+0.095); have you (+0.079); fine (+0.071); directly (+0.061)",
+      "tok_len": 40,
+      "question": "Have you spoken directly with Prime Ministers Olmert and Siniora?"
+    },
+    {
+      "uid": "test-299",
+      "error_type": "标签边界模糊（多子问题共享回答）",
+      "gold": "Clear Reply",
+      "evasion_gold": "Explicit",
+      "annotators": [
+        "Explicit",
+        "Explicit",
+        "Explicit"
+      ],
+      "pred": "Ambivalent",
+      "p_Clear Reply": 0.202,
+      "p_Ambivalent": 0.791,
+      "p_Clear Non-Reply": 0.006,
+      "tfidf_pred": "Clear Reply",
+      "tfidf_vs": "Ambivalent",
+      "tfidf_margin": 0.489,
+      "tfidf_top_ngrams": "yes (+0.289); sep because (+0.108); fine (+0.081); so yes (+0.069); because (+0.028)",
+      "tok_len": 32,
+      "question": "And if not, why not?"
+    },
+    {
+      "uid": "test-32",
+      "error_type": "明确拒答被铺垫稀释",
+      "gold": "Clear Non-Reply",
+      "evasion_gold": "Declining to answer",
+      "annotators": [
+        "Dodging",
+        "Declining to answer",
+        "Declining to answer"
+      ],
+      "pred": "Ambivalent",
+      "p_Clear Reply": 0.086,
+      "p_Ambivalent": 0.875,
+      "p_Clear Non-Reply": 0.039,
+      "tfidf_pred": "Ambivalent",
+      "tfidf_vs": "Clear Non-Reply",
+      "tfidf_margin": 0.613,
+      "tfidf_top_ngrams": "and (+0.085); we (+0.062); first (+0.041); of all (+0.038); people (+0.037)",
+      "tok_len": 172,
+      "question": "Why would you agree with Senator McCain or Senator Obama?"
+    },
+    {
+      "uid": "test-71",
+      "error_type": "明确拒答（声称不知）",
+      "gold": "Clear Non-Reply",
+      "evasion_gold": "Claims ignorance",
+      "annotators": [
+        "Claims ignorance",
+        "Claims ignorance",
+        "Claims ignorance"
+      ],
+      "pred": "Ambivalent",
+      "p_Clear Reply": 0.115,
+      "p_Ambivalent": 0.592,
+      "p_Clear Non-Reply": 0.292,
+      "tfidf_pred": "Clear Reply",
+      "tfidf_vs": "Clear Non-Reply",
+      "tfidf_margin": 0.328,
+      "tfidf_top_ngrams": "and (+0.081); more than (+0.073); than (+0.058); more (+0.051); message to (+0.05)",
+      "tok_len": 115,
+      "question": "Opinion on the potential duration of the diplomacy process"
+    },
+    {
+      "uid": "test-300",
+      "error_type": "明确拒答（要求澄清）",
+      "gold": "Clear Non-Reply",
+      "evasion_gold": "Clarification",
+      "annotators": [
+        "Clarification",
+        "Clarification",
+        "Clarification"
+      ],
+      "pred": "Ambivalent",
+      "p_Clear Reply": 0.02,
+      "p_Ambivalent": 0.532,
+      "p_Clear Non-Reply": 0.447,
+      "tfidf_pred": "Ambivalent",
+      "tfidf_vs": "Clear Non-Reply",
+      "tfidf_margin": 0.189,
+      "tfidf_top_ngrams": "iraq (+0.07); did (+0.068); your (+0.061); iran (+0.059); with (+0.052)",
+      "tok_len": 27,
+      "question": "Previous conversations with Prime Minister Maliki: Did you feel confident that he shares your view on Iraq?"
+    },
+    {
+      "uid": "test-83",
+      "error_type": "主题转移（答非所问）",
+      "gold": "Ambivalent",
+      "evasion_gold": "Dodging",
+      "annotators": [
+        "Dodging",
+        "Dodging",
+        "Dodging"
+      ],
+      "pred": "Clear Non-Reply",
+      "p_Clear Reply": 0.04,
+      "p_Ambivalent": 0.228,
+      "p_Clear Non-Reply": 0.732,
+      "tfidf_pred": "Ambivalent",
+      "tfidf_vs": "Clear Non-Reply",
+      "tfidf_margin": 1.22,
+      "tfidf_top_ngrams": "and (+0.074); more (+0.047); we (+0.042); said (+0.039); that we (+0.038)",
+      "tok_len": 480,
+      "question": "Has the U.S. reached out to Grand Ayatollah Ali al-Sistani?"
+    },
+    {
+      "uid": "test-90",
+      "error_type": "长而空泛的开场",
+      "gold": "Clear Reply",
+      "evasion_gold": "Explicit",
+      "annotators": [
+        "Explicit",
+        "Explicit",
+        "Explicit"
+      ],
+      "pred": "Ambivalent",
+      "p_Clear Reply": 0.15,
+      "p_Ambivalent": 0.737,
+      "p_Clear Non-Reply": 0.112,
+      "tfidf_pred": "Ambivalent",
+      "tfidf_vs": "Clear Reply",
+      "tfidf_margin": 0.03,
+      "tfidf_top_ngrams": "country (+0.03); that (+0.029); in power (+0.026); right (+0.026); is (+0.024)",
+      "tok_len": 476,
+      "question": "Is there anything you wish you would have done differently with regard to Iraq?"
+    },
+    {
+      "uid": "test-48",
+      "error_type": "部分回答（改写问题后作答）",
+      "gold": "Ambivalent",
+      "evasion_gold": "General",
+      "annotators": [
+        "General",
+        "General",
+        "General"
+      ],
+      "pred": "Clear Reply",
+      "p_Clear Reply": 0.6,
+      "p_Ambivalent": 0.393,
+      "p_Clear Non-Reply": 0.007,
+      "tfidf_pred": "Clear Reply",
+      "tfidf_vs": "Ambivalent",
+      "tfidf_margin": 0.028,
+      "tfidf_top_ngrams": "yes (+0.051); the congress (+0.03); no (+0.027); need (+0.023); border (+0.021)",
+      "tok_len": 884,
+      "question": "Is there any chance of getting a deal?"
+    },
+    {
+      "uid": "test-224",
+      "error_type": "数据噪声（回答混入版面文字）",
+      "gold": "Clear Reply",
+      "evasion_gold": "Explicit",
+      "annotators": [
+        "Explicit",
+        "General",
+        "Explicit"
+      ],
+      "pred": "Ambivalent",
+      "p_Clear Reply": 0.135,
+      "p_Ambivalent": 0.86,
+      "p_Clear Non-Reply": 0.005,
+      "tfidf_pred": "Clear Reply",
+      "tfidf_vs": "Ambivalent",
+      "tfidf_margin": 0.112,
+      "tfidf_top_ngrams": "am (+0.073); though sep (+0.064); go ahead (+0.063); moral (+0.062); ahead (+0.053)",
+      "tok_len": 41,
+      "question": "As a moral leader though?"
+    }
+  ],
+  "selected_model": "single_s87"
+}

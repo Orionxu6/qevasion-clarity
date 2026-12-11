@@ -1,0 +1,6 @@
+[17:58:33] majority: test macro-F1 0.2672
+[17:58:44] tfidf_ng11_none: C=4.0 val F1 0.4227 test F1 0.3762
+[17:58:58] tfidf_ng11_bal: C=1.0 val F1 0.4851 test F1 0.4333
+[17:59:10] tfidf_ng12_none: C=4.0 val F1 0.4017 test F1 0.3928
+[17:59:26] tfidf_ng12_bal: C=1.0 val F1 0.4994 test F1 0.4208
+[17:59:26] best TF-IDF on val: tfidf_ng12_bal

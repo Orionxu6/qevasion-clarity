@@ -1,0 +1,18 @@
+{
+  "dataset_name": "ailsntua/QEvasion",
+  "splits": {"train": "train", "test": "test"},
+  "text_a_column": "question",
+  "text_b_column": "interview_answer",
+  "label_column": "clarity_label",
+  "label_mapping": {
+    "Clear Reply": "Clear Reply",
+    "Ambivalent": "Ambivalent",
+    "Ambivalent Reply": "Ambivalent",
+    "Clear Non-Reply": "Clear Non-Reply"
+  },
+  "group_column": "url",
+  "group_fallback_columns": ["title", "date"],
+  "fine_label_column": "evasion_label",
+  "annotator_columns": ["annotator1", "annotator2", "annotator3"],
+  "note": "group = interview URL: 'title' is not unique (one title covers >100 press conferences)"
+}

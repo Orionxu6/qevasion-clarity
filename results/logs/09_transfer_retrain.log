@@ -1,0 +1,6 @@
+[18:36:27] device: cuda NVIDIA GeForce RTX 4070
+Some weights of RobertaModel were not initialized from the model checkpoint at roberta-base and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[18:38:21] [wgm_retrain_s42] epoch 1: loss 0.2303 val {'refusal': 0.967999871999488} (107s)
+[18:40:07] [wgm_retrain_s42] epoch 2: loss 0.0779 val {'refusal': 0.9759984639016897} (106s)
+[18:40:13] [wgm_retrain_s42] TEST macro-F1 0.8933

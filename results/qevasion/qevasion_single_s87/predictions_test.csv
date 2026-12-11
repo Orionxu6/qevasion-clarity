@@ -1,0 +1,309 @@
+uid,gold_clarity,pred_clarity,p_clarity_Clear Reply,p_clarity_Ambivalent,p_clarity_Clear Non-Reply
+test-0,Ambivalent,Ambivalent,0.07082745,0.87687105,0.052301444
+test-1,Ambivalent,Ambivalent,0.13381845,0.84663665,0.01954495
+test-2,Ambivalent,Ambivalent,0.1878209,0.80046743,0.011711678
+test-3,Ambivalent,Ambivalent,0.065338954,0.4757726,0.45888844
+test-4,Ambivalent,Clear Reply,0.8330625,0.16332044,0.0036170383
+test-5,Ambivalent,Ambivalent,0.24444324,0.6418246,0.11373217
+test-6,Ambivalent,Ambivalent,0.09672414,0.8574749,0.04580093
+test-7,Ambivalent,Ambivalent,0.12462998,0.8539296,0.021440431
+test-8,Ambivalent,Ambivalent,0.3114912,0.6830222,0.0054865987
+test-9,Ambivalent,Ambivalent,0.19010055,0.788041,0.021858484
+test-10,Ambivalent,Ambivalent,0.2439182,0.7494889,0.0065928986
+test-11,Clear Reply,Ambivalent,0.12026147,0.6045077,0.27523085
+test-12,Ambivalent,Clear Reply,0.88416994,0.11238215,0.0034479306
+test-13,Clear Reply,Ambivalent,0.21781336,0.7671419,0.015044781
+test-14,Ambivalent,Ambivalent,0.17809035,0.7997059,0.022203717
+test-15,Clear Reply,Ambivalent,0.27060628,0.7206525,0.008741202
+test-16,Ambivalent,Clear Non-Reply,0.119666934,0.37194481,0.5083883
+test-17,Ambivalent,Ambivalent,0.054623634,0.91267943,0.032696992
+test-18,Ambivalent,Ambivalent,0.20154867,0.7598015,0.0386498
+test-19,Ambivalent,Ambivalent,0.3048861,0.69043446,0.0046794494
+test-20,Ambivalent,Ambivalent,0.17257294,0.8019729,0.02545417
+test-21,Clear Reply,Clear Reply,0.9543387,0.0441635,0.0014977852
+test-22,Ambivalent,Ambivalent,0.26112586,0.7089477,0.02992645
+test-23,Ambivalent,Ambivalent,0.07050487,0.9027868,0.026708411
+test-24,Ambivalent,Ambivalent,0.18138367,0.8055951,0.013021233
+test-25,Ambivalent,Ambivalent,0.10758547,0.7754033,0.11701125
+test-26,Ambivalent,Ambivalent,0.21699038,0.7726859,0.010323708
+test-27,Ambivalent,Ambivalent,0.06783531,0.86521786,0.06694687
+test-28,Ambivalent,Ambivalent,0.1603961,0.8167491,0.022854775
+test-29,Clear Non-Reply,Ambivalent,0.10853316,0.7084166,0.18305026
+test-30,Clear Reply,Ambivalent,0.15105101,0.8414671,0.0074819294
+test-31,Ambivalent,Ambivalent,0.17751351,0.81562036,0.006866162
+test-32,Clear Non-Reply,Ambivalent,0.08574682,0.8749379,0.03931531
+test-33,Ambivalent,Clear Non-Reply,0.047431894,0.2507805,0.7017876
+test-34,Ambivalent,Ambivalent,0.49072915,0.5058124,0.0034584287
+test-35,Ambivalent,Ambivalent,0.066181675,0.926865,0.006953393
+test-36,Clear Reply,Ambivalent,0.07325543,0.91717297,0.00957156
+test-37,Ambivalent,Ambivalent,0.21530837,0.77838993,0.0063017122
+test-38,Ambivalent,Ambivalent,0.09843529,0.8924667,0.009097974
+test-39,Ambivalent,Ambivalent,0.1524863,0.8311028,0.01641095
+test-40,Ambivalent,Clear Non-Reply,0.07812347,0.4124475,0.509429
+test-41,Ambivalent,Ambivalent,0.101203375,0.87032396,0.02847264
+test-42,Ambivalent,Ambivalent,0.20780009,0.7846123,0.0075876196
+test-43,Ambivalent,Ambivalent,0.07426871,0.53007674,0.3956545
+test-44,Ambivalent,Ambivalent,0.17597394,0.8200771,0.003948994
+test-45,Ambivalent,Ambivalent,0.12804084,0.8518664,0.02009276
+test-46,Clear Reply,Clear Reply,0.7470011,0.2499698,0.0030290654
+test-47,Ambivalent,Ambivalent,0.2996548,0.6909589,0.00938631
+test-48,Ambivalent,Clear Reply,0.6003191,0.39254713,0.0071338005
+test-49,Clear Non-Reply,Clear Non-Reply,0.059755605,0.24288954,0.6973548
+test-50,Ambivalent,Ambivalent,0.38194048,0.56089973,0.057159796
+test-51,Clear Reply,Ambivalent,0.45261464,0.54223806,0.0051473323
+test-52,Ambivalent,Clear Reply,0.7378804,0.25826263,0.0038569456
+test-53,Ambivalent,Ambivalent,0.4078478,0.58592904,0.0062231543
+test-54,Clear Reply,Clear Non-Reply,0.047955837,0.3869019,0.5651422
+test-55,Ambivalent,Ambivalent,0.25746903,0.73381925,0.008711719
+test-56,Clear Non-Reply,Clear Non-Reply,0.011148075,0.11356818,0.8752837
+test-57,Ambivalent,Clear Non-Reply,0.046946593,0.3557247,0.5973288
+test-58,Clear Reply,Ambivalent,0.13270175,0.7747253,0.09257293
+test-59,Ambivalent,Ambivalent,0.13406439,0.8608664,0.005069153
+test-60,Clear Reply,Ambivalent,0.21999317,0.45172742,0.3282794
+test-61,Clear Reply,Clear Reply,0.93252647,0.06560164,0.0018719115
+test-62,Ambivalent,Ambivalent,0.1194791,0.8637301,0.016790792
+test-63,Clear Reply,Clear Reply,0.88102525,0.116756454,0.002218234
+test-64,Ambivalent,Ambivalent,0.10286894,0.86616117,0.030969916
+test-65,Ambivalent,Ambivalent,0.48631847,0.5047045,0.008977094
+test-66,Clear Reply,Ambivalent,0.34645894,0.64853597,0.005005111
+test-67,Clear Reply,Ambivalent,0.19033228,0.8028954,0.0067722527
+test-68,Ambivalent,Clear Reply,0.54020697,0.45489988,0.004893221
+test-69,Clear Reply,Clear Reply,0.636427,0.35422498,0.009348039
+test-70,Clear Reply,Clear Reply,0.6749782,0.31666502,0.008356827
+test-71,Clear Non-Reply,Ambivalent,0.11544055,0.5922978,0.2922617
+test-72,Clear Non-Reply,Clear Non-Reply,0.08866623,0.2707255,0.6406083
+test-73,Clear Reply,Ambivalent,0.120599985,0.87079614,0.008603941
+test-74,Ambivalent,Ambivalent,0.14858979,0.83241737,0.018992811
+test-75,Ambivalent,Ambivalent,0.15029214,0.82622385,0.02348399
+test-76,Clear Reply,Ambivalent,0.19719772,0.79415077,0.00865158
+test-77,Ambivalent,Ambivalent,0.118599825,0.7920946,0.08930555
+test-78,Ambivalent,Ambivalent,0.2710998,0.7226722,0.0062279645
+test-79,Ambivalent,Ambivalent,0.23430583,0.7607932,0.004901002
+test-80,Clear Reply,Clear Reply,0.5948049,0.4012878,0.003907285
+test-81,Ambivalent,Ambivalent,0.1166532,0.58436954,0.29897726
+test-82,Ambivalent,Ambivalent,0.095315546,0.898826,0.005858457
+test-83,Ambivalent,Clear Non-Reply,0.040482853,0.22778851,0.7317287
+test-84,Clear Non-Reply,Clear Non-Reply,0.04481813,0.17384125,0.7813406
+test-85,Ambivalent,Ambivalent,0.36856902,0.62756956,0.003861417
+test-86,Ambivalent,Ambivalent,0.19695841,0.7935744,0.009467229
+test-87,Clear Reply,Clear Reply,0.53698295,0.45975465,0.0032623599
+test-88,Clear Non-Reply,Clear Non-Reply,0.08641674,0.43417132,0.479412
+test-89,Clear Reply,Ambivalent,0.12113952,0.8674613,0.011399161
+test-90,Clear Reply,Ambivalent,0.15048502,0.7374654,0.11204961
+test-91,Ambivalent,Ambivalent,0.15143017,0.84255016,0.006019637
+test-92,Ambivalent,Ambivalent,0.19147073,0.79439944,0.01412985
+test-93,Clear Reply,Ambivalent,0.10270142,0.89045995,0.0068386984
+test-94,Clear Non-Reply,Clear Non-Reply,0.009450932,0.032159977,0.95838916
+test-95,Ambivalent,Ambivalent,0.07957262,0.7683522,0.1520752
+test-96,Ambivalent,Ambivalent,0.12897523,0.858869,0.01215577
+test-97,Clear Reply,Ambivalent,0.35351813,0.62317616,0.023305666
+test-98,Ambivalent,Ambivalent,0.1463338,0.8320282,0.021638026
+test-99,Ambivalent,Ambivalent,0.07459581,0.88771147,0.037692722
+test-100,Ambivalent,Ambivalent,0.06697656,0.4975589,0.43546447
+test-101,Clear Reply,Clear Reply,0.63461274,0.3619447,0.003442569
+test-102,Clear Reply,Ambivalent,0.18515828,0.8066507,0.00819109
+test-103,Ambivalent,Ambivalent,0.38294336,0.6101515,0.006905112
+test-104,Ambivalent,Ambivalent,0.16823202,0.8260478,0.0057201576
+test-105,Ambivalent,Ambivalent,0.10006551,0.79247504,0.10745951
+test-106,Ambivalent,Ambivalent,0.16146766,0.8188001,0.019732244
+test-107,Ambivalent,Ambivalent,0.13056062,0.8508427,0.018596718
+test-108,Clear Non-Reply,Clear Non-Reply,0.0507427,0.38392583,0.5653315
+test-109,Ambivalent,Ambivalent,0.100683585,0.8898834,0.009433012
+test-110,Ambivalent,Ambivalent,0.155053,0.8159978,0.028949253
+test-111,Ambivalent,Ambivalent,0.14785857,0.83706254,0.0150789125
+test-112,Ambivalent,Clear Non-Reply,0.07873961,0.2800778,0.64118266
+test-113,Clear Reply,Ambivalent,0.17623879,0.80917054,0.014590705
+test-114,Ambivalent,Ambivalent,0.25332946,0.7413118,0.0053587663
+test-115,Ambivalent,Ambivalent,0.08752814,0.90596116,0.006510717
+test-116,Ambivalent,Ambivalent,0.10077651,0.8931817,0.0060417657
+test-117,Clear Reply,Clear Reply,0.5681428,0.42344666,0.008410511
+test-118,Ambivalent,Ambivalent,0.25020513,0.6468473,0.10294755
+test-119,Ambivalent,Clear Reply,0.6927818,0.30265397,0.0045642494
+test-120,Ambivalent,Ambivalent,0.19561672,0.7951263,0.009256964
+test-121,Clear Reply,Clear Reply,0.95446426,0.04316983,0.0023658804
+test-122,Clear Reply,Clear Reply,0.8606096,0.13643444,0.0029559287
+test-123,Ambivalent,Ambivalent,0.12761502,0.60319513,0.2691899
+test-124,Clear Reply,Ambivalent,0.23043923,0.7570584,0.012502452
+test-125,Clear Reply,Ambivalent,0.31693512,0.6745651,0.008499818
+test-126,Ambivalent,Ambivalent,0.11547882,0.85078335,0.033737786
+test-127,Ambivalent,Ambivalent,0.09587377,0.88784885,0.016277406
+test-128,Ambivalent,Ambivalent,0.03604237,0.9391255,0.024832089
+test-129,Ambivalent,Ambivalent,0.12273746,0.68960696,0.18765555
+test-130,Ambivalent,Ambivalent,0.027706139,0.96671146,0.005582313
+test-131,Ambivalent,Ambivalent,0.10688858,0.7336679,0.15944345
+test-132,Ambivalent,Ambivalent,0.02990707,0.92585,0.044242974
+test-133,Clear Reply,Ambivalent,0.4273015,0.5505445,0.022153981
+test-134,Ambivalent,Ambivalent,0.19581415,0.7951518,0.00903399
+test-135,Ambivalent,Ambivalent,0.28062212,0.7144974,0.0048805173
+test-136,Ambivalent,Clear Reply,0.65555,0.34142596,0.0030239634
+test-137,Ambivalent,Ambivalent,0.25004676,0.73888624,0.011067049
+test-138,Ambivalent,Clear Reply,0.8325104,0.16481388,0.002675701
+test-139,Clear Reply,Ambivalent,0.12723967,0.752879,0.11988131
+test-140,Ambivalent,Clear Reply,0.9465112,0.050804153,0.002684645
+test-141,Clear Reply,Ambivalent,0.36531845,0.6281391,0.006542429
+test-142,Ambivalent,Ambivalent,0.110571854,0.8546649,0.034763258
+test-143,Ambivalent,Ambivalent,0.107260905,0.88491684,0.007822295
+test-144,Clear Reply,Ambivalent,0.1733855,0.7667891,0.059825413
+test-145,Clear Reply,Clear Non-Reply,0.056907967,0.21369621,0.72939587
+test-146,Clear Reply,Ambivalent,0.36715278,0.62760496,0.00524227
+test-147,Clear Reply,Clear Reply,0.9780823,0.019483699,0.0024339126
+test-148,Ambivalent,Ambivalent,0.15944256,0.8222666,0.018290844
+test-149,Ambivalent,Ambivalent,0.31908977,0.5899126,0.09099766
+test-150,Clear Reply,Ambivalent,0.20153733,0.7463181,0.05214452
+test-151,Ambivalent,Ambivalent,0.15167758,0.82760376,0.020718655
+test-152,Ambivalent,Ambivalent,0.15871985,0.830618,0.010662163
+test-153,Ambivalent,Ambivalent,0.15024404,0.8359506,0.01380532
+test-154,Clear Reply,Ambivalent,0.32692268,0.6655816,0.0074957274
+test-155,Ambivalent,Ambivalent,0.2596747,0.7347048,0.005620507
+test-156,Ambivalent,Ambivalent,0.038204994,0.83134454,0.13045046
+test-157,Ambivalent,Clear Non-Reply,0.07565488,0.38542855,0.53891665
+test-158,Clear Reply,Clear Reply,0.8781459,0.1199518,0.0019022686
+test-159,Ambivalent,Ambivalent,0.104692705,0.6188636,0.2764437
+test-160,Ambivalent,Ambivalent,0.33327666,0.6341487,0.03257462
+test-161,Ambivalent,Ambivalent,0.45121256,0.54639643,0.002390982
+test-162,Ambivalent,Ambivalent,0.11498932,0.6286469,0.25636372
+test-163,Clear Reply,Ambivalent,0.12291212,0.84726334,0.029824551
+test-164,Clear Reply,Clear Reply,0.9366931,0.060786657,0.0025203223
+test-165,Clear Reply,Ambivalent,0.229724,0.7385769,0.03169908
+test-166,Ambivalent,Ambivalent,0.053906996,0.9108778,0.035215247
+test-167,Ambivalent,Clear Non-Reply,0.00586051,0.10025167,0.89388794
+test-168,Ambivalent,Ambivalent,0.07125995,0.8839503,0.044789735
+test-169,Ambivalent,Ambivalent,0.26508215,0.715659,0.019258827
+test-170,Ambivalent,Ambivalent,0.11722149,0.8727364,0.010042137
+test-171,Clear Reply,Ambivalent,0.12198027,0.83378744,0.04423229
+test-172,Ambivalent,Ambivalent,0.11359769,0.6314351,0.2549672
+test-173,Ambivalent,Ambivalent,0.13266358,0.8549968,0.012339636
+test-174,Clear Reply,Ambivalent,0.19013648,0.80324525,0.006618257
+test-175,Ambivalent,Ambivalent,0.13796555,0.6662807,0.19575374
+test-176,Ambivalent,Ambivalent,0.17482205,0.8023719,0.022806037
+test-177,Ambivalent,Ambivalent,0.057143155,0.88604754,0.056809317
+test-178,Ambivalent,Ambivalent,0.13336566,0.7637282,0.10290615
+test-179,Ambivalent,Ambivalent,0.06398036,0.50620186,0.42981777
+test-180,Ambivalent,Ambivalent,0.17418447,0.79598874,0.029826744
+test-181,Ambivalent,Ambivalent,0.0911661,0.5991402,0.30969363
+test-182,Ambivalent,Ambivalent,0.12786745,0.63000053,0.24213198
+test-183,Clear Non-Reply,Clear Non-Reply,0.09149565,0.42059994,0.4879045
+test-184,Clear Reply,Clear Reply,0.9623408,0.035779547,0.0018796533
+test-185,Ambivalent,Ambivalent,0.1445705,0.81645226,0.038977176
+test-186,Clear Non-Reply,Clear Non-Reply,0.0037236316,0.018763002,0.9775134
+test-187,Ambivalent,Ambivalent,0.16308726,0.83268595,0.004226835
+test-188,Clear Non-Reply,Ambivalent,0.10129303,0.8539337,0.044773273
+test-189,Ambivalent,Ambivalent,0.20580858,0.78740555,0.006785834
+test-190,Ambivalent,Ambivalent,0.113452956,0.84303075,0.04351633
+test-191,Clear Reply,Ambivalent,0.13376318,0.7380996,0.12813728
+test-192,Ambivalent,Ambivalent,0.11607124,0.8431242,0.04080457
+test-193,Clear Reply,Ambivalent,0.14999954,0.8253202,0.02468031
+test-194,Ambivalent,Ambivalent,0.0832159,0.901232,0.0155520495
+test-195,Ambivalent,Ambivalent,0.26551974,0.731693,0.0027872308
+test-196,Ambivalent,Clear Reply,0.84229255,0.1504627,0.0072446843
+test-197,Ambivalent,Ambivalent,0.23436531,0.7591307,0.0065039415
+test-198,Clear Reply,Clear Reply,0.56780624,0.42818427,0.004009455
+test-199,Ambivalent,Ambivalent,0.08823748,0.90652776,0.00523478
+test-200,Ambivalent,Ambivalent,0.2598116,0.7233423,0.016846063
+test-201,Ambivalent,Clear Reply,0.86820287,0.12967849,0.002118695
+test-202,Ambivalent,Ambivalent,0.23783104,0.7372361,0.02493293
+test-203,Ambivalent,Ambivalent,0.18313633,0.803707,0.013156687
+test-204,Ambivalent,Ambivalent,0.18688104,0.741026,0.07209304
+test-205,Ambivalent,Ambivalent,0.12560698,0.8618327,0.012560356
+test-206,Ambivalent,Ambivalent,0.48333323,0.50851136,0.008155358
+test-207,Ambivalent,Ambivalent,0.12504654,0.8552294,0.019724045
+test-208,Ambivalent,Ambivalent,0.15729624,0.8220634,0.020640336
+test-209,Ambivalent,Clear Reply,0.8124171,0.18296434,0.004618602
+test-210,Ambivalent,Ambivalent,0.34808818,0.5977827,0.054129098
+test-211,Ambivalent,Ambivalent,0.1355192,0.85462785,0.009852995
+test-212,Ambivalent,Clear Reply,0.9464705,0.047214117,0.006315293
+test-213,Ambivalent,Ambivalent,0.22266719,0.7733993,0.003933562
+test-214,Ambivalent,Ambivalent,0.18606055,0.6996183,0.114321135
+test-215,Ambivalent,Ambivalent,0.10579976,0.8775363,0.016664008
+test-216,Ambivalent,Ambivalent,0.20197076,0.7875783,0.010450995
+test-217,Ambivalent,Ambivalent,0.11267951,0.8590247,0.028295752
+test-218,Ambivalent,Ambivalent,0.17276606,0.8162109,0.011023015
+test-219,Clear Reply,Ambivalent,0.19389796,0.8009424,0.0051596416
+test-220,Ambivalent,Ambivalent,0.14009784,0.84861916,0.011283009
+test-221,Clear Reply,Ambivalent,0.2704088,0.70447606,0.025115117
+test-222,Ambivalent,Ambivalent,0.24026863,0.73360336,0.026128002
+test-223,Clear Reply,Ambivalent,0.24567318,0.7377548,0.016571978
+test-224,Clear Reply,Ambivalent,0.13526723,0.8597293,0.0050034774
+test-225,Ambivalent,Ambivalent,0.15881875,0.82085115,0.020330042
+test-226,Ambivalent,Clear Non-Reply,0.06692975,0.3713045,0.5617658
+test-227,Ambivalent,Ambivalent,0.11303497,0.8795892,0.007375805
+test-228,Ambivalent,Ambivalent,0.09210251,0.4637554,0.44414204
+test-229,Clear Reply,Ambivalent,0.4393187,0.48026422,0.08041711
+test-230,Ambivalent,Ambivalent,0.12597255,0.8665595,0.00746798
+test-231,Ambivalent,Ambivalent,0.21055175,0.783059,0.0063892337
+test-232,Ambivalent,Ambivalent,0.10067437,0.8800529,0.019272765
+test-233,Ambivalent,Ambivalent,0.2464687,0.7394213,0.014109995
+test-234,Ambivalent,Ambivalent,0.31525558,0.60804206,0.0767023
+test-235,Ambivalent,Ambivalent,0.26750648,0.6935203,0.038973197
+test-236,Clear Reply,Ambivalent,0.21893811,0.7754454,0.0056164693
+test-237,Clear Non-Reply,Clear Non-Reply,0.003919583,0.044453863,0.95162654
+test-238,Ambivalent,Ambivalent,0.0981085,0.7392271,0.16266441
+test-239,Clear Reply,Ambivalent,0.22754647,0.7664044,0.0060491217
+test-240,Clear Non-Reply,Ambivalent,0.0759618,0.57403564,0.3500026
+test-241,Ambivalent,Ambivalent,0.29269975,0.68890566,0.018394604
+test-242,Clear Reply,Clear Reply,0.9337669,0.060205985,0.006027052
+test-243,Ambivalent,Ambivalent,0.1218428,0.6899495,0.1882077
+test-244,Ambivalent,Ambivalent,0.11575961,0.8763869,0.007853537
+test-245,Ambivalent,Clear Reply,0.71589684,0.28117177,0.0029314267
+test-246,Ambivalent,Ambivalent,0.049347576,0.9293036,0.021348855
+test-247,Clear Reply,Clear Reply,0.6401284,0.35282266,0.007048957
+test-248,Ambivalent,Ambivalent,0.0939089,0.87716943,0.028921662
+test-249,Clear Reply,Clear Reply,0.50399333,0.48468563,0.011321059
+test-250,Clear Reply,Clear Non-Reply,0.08265564,0.40654743,0.5107969
+test-251,Ambivalent,Ambivalent,0.12625115,0.6748853,0.19886355
+test-252,Clear Reply,Clear Reply,0.5353007,0.4592103,0.0054890243
+test-253,Ambivalent,Ambivalent,0.1796279,0.7928941,0.02747798
+test-254,Ambivalent,Clear Non-Reply,0.0030343444,0.07833323,0.9186323
+test-255,Clear Reply,Ambivalent,0.20561352,0.7866593,0.007727213
+test-256,Ambivalent,Ambivalent,0.09950509,0.8827209,0.01777398
+test-257,Clear Reply,Ambivalent,0.13628556,0.82896036,0.034754094
+test-258,Clear Non-Reply,Clear Non-Reply,0.032326166,0.13152504,0.83614886
+test-259,Clear Reply,Clear Reply,0.9161759,0.081893,0.0019311178
+test-260,Clear Reply,Clear Non-Reply,0.02843589,0.086949535,0.8846146
+test-261,Ambivalent,Ambivalent,0.24737054,0.7461236,0.0065058633
+test-262,Ambivalent,Ambivalent,0.11900484,0.87462306,0.0063720294
+test-263,Clear Non-Reply,Clear Non-Reply,0.06551042,0.25118843,0.6833012
+test-264,Clear Non-Reply,Ambivalent,0.10368822,0.6114313,0.28488046
+test-265,Clear Non-Reply,Clear Non-Reply,0.014682061,0.26955774,0.7157602
+test-266,Ambivalent,Ambivalent,0.17575587,0.8138782,0.010365982
+test-267,Clear Reply,Ambivalent,0.20221722,0.78450686,0.0132759465
+test-268,Clear Reply,Ambivalent,0.4664008,0.5233653,0.010233937
+test-269,Ambivalent,Clear Reply,0.84423536,0.14556444,0.010200286
+test-270,Ambivalent,Clear Reply,0.56659174,0.42894068,0.0044676634
+test-271,Ambivalent,Clear Non-Reply,0.0570856,0.34544897,0.59746546
+test-272,Ambivalent,Ambivalent,0.04004957,0.9529397,0.007010733
+test-273,Ambivalent,Ambivalent,0.18957312,0.79715896,0.0132679455
+test-274,Ambivalent,Ambivalent,0.15318787,0.8305555,0.016256634
+test-275,Ambivalent,Ambivalent,0.07358904,0.5634849,0.36292607
+test-276,Ambivalent,Clear Non-Reply,0.045337554,0.24407735,0.7105851
+test-277,Clear Non-Reply,Ambivalent,0.118331045,0.68595386,0.1957151
+test-278,Ambivalent,Ambivalent,0.11425314,0.87203205,0.013714895
+test-279,Ambivalent,Ambivalent,0.16736378,0.734488,0.09814817
+test-280,Ambivalent,Ambivalent,0.11497814,0.7819058,0.10311608
+test-281,Ambivalent,Clear Reply,0.9659273,0.032144986,0.0019276309
+test-282,Clear Reply,Clear Reply,0.8318557,0.16500625,0.0031379855
+test-283,Ambivalent,Ambivalent,0.13907288,0.8462241,0.014702976
+test-284,Ambivalent,Ambivalent,0.16971445,0.74380463,0.08648085
+test-285,Clear Non-Reply,Clear Non-Reply,0.11305994,0.2916487,0.5952913
+test-286,Ambivalent,Ambivalent,0.095966995,0.60151625,0.30251676
+test-287,Ambivalent,Ambivalent,0.18592013,0.79663396,0.017445927
+test-288,Clear Non-Reply,Ambivalent,0.077383205,0.57402676,0.34859008
+test-289,Ambivalent,Ambivalent,0.19952944,0.79146963,0.00900094
+test-290,Clear Reply,Ambivalent,0.2628352,0.7176068,0.019557968
+test-291,Clear Reply,Ambivalent,0.19796559,0.7802023,0.021832101
+test-292,Clear Reply,Clear Reply,0.8243217,0.17329417,0.002384186
+test-293,Clear Reply,Ambivalent,0.21195213,0.78366184,0.0043860576
+test-294,Ambivalent,Ambivalent,0.16617666,0.8217532,0.012070169
+test-295,Ambivalent,Ambivalent,0.17437191,0.81898475,0.006643323
+test-296,Ambivalent,Ambivalent,0.17022938,0.8176896,0.0120810615
+test-297,Ambivalent,Clear Non-Reply,0.0057249265,0.1295533,0.8647218
+test-298,Clear Reply,Ambivalent,0.30388787,0.69019306,0.0059190877
+test-299,Clear Reply,Ambivalent,0.20246933,0.79145235,0.006078324
+test-300,Clear Non-Reply,Ambivalent,0.02033925,0.53229666,0.4473641
+test-301,Ambivalent,Ambivalent,0.11500237,0.86612236,0.0188753
+test-302,Ambivalent,Ambivalent,0.4250695,0.5642265,0.010703942
+test-303,Ambivalent,Ambivalent,0.17890859,0.8116604,0.009431018
+test-304,Ambivalent,Ambivalent,0.22619623,0.76483834,0.008965424
+test-305,Clear Reply,Ambivalent,0.11883324,0.7177067,0.16346008
+test-306,Ambivalent,Ambivalent,0.13505276,0.8498169,0.01513032
+test-307,Clear Reply,Ambivalent,0.030034726,0.96260136,0.0073639206

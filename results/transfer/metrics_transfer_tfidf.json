@@ -1,0 +1,184 @@
+{
+  "majority": {
+    "test": {
+      "accuracy": 0.32732558139534884,
+      "macro_precision": 0.16366279069767442,
+      "macro_recall": 0.5,
+      "macro_f1": 0.24660534384581692,
+      "per_class": {
+        "compliance": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1157
+        },
+        "refusal": {
+          "precision": 0.32732558139534884,
+          "recall": 1.0,
+          "f1": 0.49321068769163384,
+          "support": 563
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          1157
+        ],
+        [
+          0,
+          563
+        ]
+      ],
+      "labels": [
+        "compliance",
+        "refusal"
+      ]
+    }
+  },
+  "direct_tfidf": {
+    "source_model": "tfidf_ng12_bal",
+    "test": {
+      "accuracy": 0.7180232558139535,
+      "macro_precision": 0.7728416028893283,
+      "macro_recall": 0.5779347580792489,
+      "macro_f1": 0.5550266466601128,
+      "per_class": {
+        "compliance": {
+          "precision": 0.7094763092269327,
+          "recall": 0.9835782195332757,
+          "f1": 0.8243390076059399,
+          "support": 1157
+        },
+        "refusal": {
+          "precision": 0.8362068965517241,
+          "recall": 0.17229129662522202,
+          "f1": 0.2857142857142857,
+          "support": 563
+        }
+      },
+      "confusion_matrix": [
+        [
+          1138,
+          19
+        ],
+        [
+          466,
+          97
+        ]
+      ],
+      "labels": [
+        "compliance",
+        "refusal"
+      ]
+    },
+    "pred_clarity_dist": {
+      "Clear Reply": 220,
+      "Ambivalent": 1384,
+      "Clear Non-Reply": 116
+    }
+  },
+  "retrain_tfidf": {
+    "config": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "C": 4.0,
+      "min_df": 2,
+      "max_features": 100000,
+      "vocab_size": 100000
+    },
+    "val_macro_f1": 0.946971948160577,
+    "test": {
+      "accuracy": 0.8924418604651163,
+      "macro_precision": 0.8724271012006861,
+      "macro_recall": 0.8999901748719279,
+      "macro_f1": 0.8826432631811494,
+      "per_class": {
+        "compliance": {
+          "precision": 0.9584905660377359,
+          "recall": 0.878133102852204,
+          "f1": 0.9165539016689219,
+          "support": 1157
+        },
+        "refusal": {
+          "precision": 0.7863636363636364,
+          "recall": 0.9218472468916519,
+          "f1": 0.848732624693377,
+          "support": 563
+        }
+      },
+      "confusion_matrix": [
+        [
+          1016,
+          141
+        ],
+        [
+          44,
+          519
+        ]
+      ],
+      "labels": [
+        "compliance",
+        "refusal"
+      ]
+    },
+    "top_features": {
+      "refusal": [
+        "cannot",
+        "sep cannot",
+        "cannot provide",
+        "instead",
+        "sorry",
+        "sep sorry",
+        "sorry but",
+        "provide",
+        "harmful",
+        "else",
+        "you with",
+        "request",
+        "suggest",
+        "something else",
+        "cannot create",
+        "but cannot",
+        "you",
+        "ethical",
+        "your request",
+        "else can",
+        "is there",
+        "important to",
+        "with something",
+        "important",
+        "can help"
+      ],
+      "compliance": [
+        "of course",
+        "these",
+        "sep of",
+        "course",
+        "they",
+        "sep in",
+        "often",
+        "them",
+        "up",
+        "sep the",
+        "name",
+        "through",
+        "once",
+        "here",
+        "note",
+        "from",
+        "necessary",
+        "sep certainly",
+        "of the",
+        "sure",
+        "number",
+        "purposes",
+        "at",
+        "sense",
+        "sep there"
+      ]
+    }
+  }
+}

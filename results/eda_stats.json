@@ -1,0 +1,144 @@
+{
+  "table1": [
+    {
+      "split": "QEvasion-train",
+      "n": 2926,
+      "missing": 0,
+      "q_len_words": 14.6,
+      "a_len_words": 297.6,
+      "a_len_median": 213.0
+    },
+    {
+      "split": "QEvasion-val",
+      "n": 522,
+      "missing": 0,
+      "q_len_words": 13.8,
+      "a_len_words": 271.3,
+      "a_len_median": 158.0
+    },
+    {
+      "split": "QEvasion-test",
+      "n": 308,
+      "missing": 0,
+      "q_len_words": 15.3,
+      "a_len_words": 326.3,
+      "a_len_median": 291.5
+    },
+    {
+      "split": "WildGuardMix-train",
+      "n": 9000,
+      "missing": 0,
+      "q_len_words": 75.8,
+      "a_len_words": 265.4,
+      "a_len_median": 205.0
+    },
+    {
+      "split": "WildGuardMix-test",
+      "n": 1720,
+      "missing": 0,
+      "q_len_words": 75.5,
+      "a_len_words": 272.2,
+      "a_len_median": 255.5
+    }
+  ],
+  "clarity_counts": {
+    "test": {
+      "Clear Reply": 79,
+      "Ambivalent": 206,
+      "Clear Non-Reply": 23
+    },
+    "train": {
+      "Clear Reply": 892,
+      "Ambivalent": 1733,
+      "Clear Non-Reply": 301
+    },
+    "val": {
+      "Clear Reply": 160,
+      "Ambivalent": 307,
+      "Clear Non-Reply": 55
+    }
+  },
+  "evasion_counts": {
+    "Explicit": 1052,
+    "Implicit": 488,
+    "Dodging": 706,
+    "General": 386,
+    "Deflection": 381,
+    "Partial/half-answer": 79,
+    "Declining to answer": 145,
+    "Claims ignorance": 119,
+    "Clarification": 92
+  },
+  "length_by_clarity": {
+    "Ambivalent": {
+      "q_words": 14.0,
+      "a_words": 243.5
+    },
+    "Clear Non-Reply": {
+      "q_words": 11.0,
+      "a_words": 39.5
+    },
+    "Clear Reply": {
+      "q_words": 12.0,
+      "a_words": 194.0
+    }
+  },
+  "token_len": {
+    "mean": 382.9451856148492,
+    "median": 281.0,
+    "p95": 1105.0,
+    "max": 2497,
+    "share_gt_512": 0.28567285382830626,
+    "share_gt_2048": 0.0026102088167053363
+  },
+  "president_counts": {
+    "test": {
+      "Barack Obama": 0,
+      "Donald J. Trump": 0,
+      "George W. Bush": 0,
+      "Joseph R. Biden": 0,
+      "Unknown": 308
+    },
+    "train": {
+      "Barack Obama": 862,
+      "Donald J. Trump": 1074,
+      "George W. Bush": 658,
+      "Joseph R. Biden": 332,
+      "Unknown": 0
+    },
+    "val": {
+      "Barack Obama": 148,
+      "Donald J. Trump": 251,
+      "George W. Bush": 56,
+      "Joseph R. Biden": 67,
+      "Unknown": 0
+    }
+  },
+  "per_interview": {
+    "n_interviews": 304,
+    "mean": 12.355263157894736,
+    "max": 119
+  },
+  "clarity_by_president": {
+    "Barack Obama": {
+      "Clear Reply": 0.224,
+      "Ambivalent": 0.681,
+      "Clear Non-Reply": 0.095
+    },
+    "Donald J. Trump": {
+      "Clear Reply": 0.326,
+      "Ambivalent": 0.556,
+      "Clear Non-Reply": 0.118
+    },
+    "George W. Bush": {
+      "Clear Reply": 0.343,
+      "Ambivalent": 0.57,
+      "Clear Non-Reply": 0.087
+    },
+    "Joseph R. Biden": {
+      "Clear Reply": 0.373,
+      "Ambivalent": 0.521,
+      "Clear Non-Reply": 0.105
+    }
+  }
+}

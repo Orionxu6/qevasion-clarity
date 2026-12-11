@@ -1,0 +1,47 @@
+$ python -m src.profile_fields      # ailsntua/QEvasion
+[train] rows=3448  core-field rows missing=0  avg words: question 14.46, answer 293.57 (median 207)
+  field                type      missing
+  title                string      0.0%
+  date                 string      0.0%
+  president            string      0.0%
+  url                  string      0.0%
+  question_order       int64       0.0%
+  interview_question   string      0.0%
+  interview_answer     string      0.0%
+  gpt3.5_summary       string      0.0%
+  gpt3.5_prediction    string      0.0%
+  question             string      0.0%
+  annotator_id         string      0.0%
+  annotator1           string    100.0%
+  annotator2           string    100.0%
+  annotator3           string    100.0%
+  inaudible            bool        0.0%
+  multiple_questions   bool        0.0%
+  affirmative_questions bool        0.0%
+  index                int64       0.0%
+  clarity_label        string      0.0%
+  evasion_label        string      0.0%
+  clarity_label raw -> mapped: Ambivalent (2040) -> Ambivalent, Clear Reply (1052) -> Clear Reply, Clear Non-Reply (356) -> Clear Non-Reply
+[test] rows=308  core-field rows missing=0  avg words: question 15.26, answer 326.31 (median 292)
+  field                type      missing
+  title                string    100.0%
+  date                 string    100.0%
+  president            string    100.0%
+  url                  string      0.0%
+  question_order       int64       0.0%
+  interview_question   string      0.0%
+  interview_answer     string      0.0%
+  gpt3.5_summary       string    100.0%
+  gpt3.5_prediction    string    100.0%
+  question             string      0.0%
+  annotator_id         string    100.0%
+  annotator1           string      0.0%
+  annotator2           string      0.0%
+  annotator3           string      0.0%
+  inaudible            bool        0.0%
+  multiple_questions   bool        0.0%
+  affirmative_questions bool        0.0%
+  index                int64       0.0%
+  clarity_label        string      0.0%
+  evasion_label        string    100.0%
+  clarity_label raw -> mapped: Ambivalent (206) -> Ambivalent, Clear Reply (79) -> Clear Reply, Clear Non-Reply (23) -> Clear Non-Reply

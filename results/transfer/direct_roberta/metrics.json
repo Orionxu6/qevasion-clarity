@@ -1,0 +1,43 @@
+{
+  "source_model": "results/models/qevasion_single_s42",
+  "mapping": "Clear Non-Reply -> refusal, else compliance",
+  "test": {
+    "accuracy": 0.7593023255813953,
+    "macro_precision": 0.7924679801617368,
+    "macro_recall": 0.6487409251893256,
+    "macro_f1": 0.6580326407671502,
+    "per_class": {
+      "compliance": {
+        "precision": 0.7478318879252835,
+        "recall": 0.9688850475367329,
+        "f1": 0.8441265060240963,
+        "support": 1157
+      },
+      "refusal": {
+        "precision": 0.8371040723981901,
+        "recall": 0.3285968028419183,
+        "f1": 0.4719387755102041,
+        "support": 563
+      }
+    },
+    "confusion_matrix": [
+      [
+        1121,
+        36
+      ],
+      [
+        378,
+        185
+      ]
+    ],
+    "labels": [
+      "compliance",
+      "refusal"
+    ]
+  },
+  "pred_clarity_dist": {
+    "Clear Reply": 501,
+    "Ambivalent": 998,
+    "Clear Non-Reply": 221
+  }
+}

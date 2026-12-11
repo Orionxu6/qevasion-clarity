@@ -1,0 +1,12 @@
+[18:26:56] device: cuda NVIDIA GeForce RTX 4070
+Token indices sequence length is longer than the specified maximum sequence length for this model (583 > 512). Running this sequence through the model will result in indexing errors
+Some weights of RobertaModel were not initialized from the model checkpoint at roberta-base and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+~/nlp/qevasion-clarity/src/roberta.py:213: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step(); opt.zero_grad()
+[18:28:08] [qevasion_chunk_s42] epoch 1: loss 2.9140 val {'clarity': 0.29157221655521554, 'evasion': 0.06609579504316347} (68s)
+[18:29:16] [qevasion_chunk_s42] epoch 2: loss 2.4912 val {'clarity': 0.5960468771015375, 'evasion': 0.2765281163888068} (68s)
+[18:30:24] [qevasion_chunk_s42] epoch 3: loss 2.1403 val {'clarity': 0.5790622974938006, 'evasion': 0.2975058003317444} (68s)
+[18:31:32] [qevasion_chunk_s42] epoch 4: loss 1.8709 val {'clarity': 0.5865830041056628, 'evasion': 0.2959241293693474} (68s)
+[18:32:40] [qevasion_chunk_s42] epoch 5: loss 1.6242 val {'clarity': 0.6008596499645092, 'evasion': 0.3078945873483517} (68s)
+[18:32:44] [qevasion_chunk_s42] TEST clarity macro-F1 0.6283 evasion macro-F1 0.3347 clarity_via_evasion macro-F1 0.5788

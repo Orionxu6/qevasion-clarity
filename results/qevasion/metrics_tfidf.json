@@ -1,0 +1,1109 @@
+{
+  "majority": {
+    "val": {
+      "accuracy": 0.5881226053639846,
+      "macro_precision": 0.19604086845466154,
+      "macro_recall": 0.3333333333333333,
+      "macro_f1": 0.24688379573783673,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 160
+        },
+        "Ambivalent": {
+          "precision": 0.5881226053639846,
+          "recall": 1.0,
+          "f1": 0.7406513872135102,
+          "support": 307
+        },
+        "Clear Non-Reply": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 55
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          160,
+          0
+        ],
+        [
+          0,
+          307,
+          0
+        ],
+        [
+          0,
+          55,
+          0
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "test": {
+      "accuracy": 0.6688311688311688,
+      "macro_precision": 0.22294372294372292,
+      "macro_recall": 0.3333333333333333,
+      "macro_f1": 0.26718547341115434,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 79
+        },
+        "Ambivalent": {
+          "precision": 0.6688311688311688,
+          "recall": 1.0,
+          "f1": 0.8015564202334631,
+          "support": 206
+        },
+        "Clear Non-Reply": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 23
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          79,
+          0
+        ],
+        [
+          0,
+          206,
+          0
+        ],
+        [
+          0,
+          23,
+          0
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "test_lenient": {
+      "accuracy": 0.7954545454545454,
+      "macro_precision": 0.26515151515151514,
+      "macro_recall": 0.3333333333333333,
+      "macro_f1": 0.29535864978902954,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 48
+        },
+        "Ambivalent": {
+          "precision": 0.7954545454545454,
+          "recall": 1.0,
+          "f1": 0.8860759493670886,
+          "support": 245
+        },
+        "Clear Non-Reply": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 15
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          245,
+          0
+        ],
+        [
+          0,
+          15,
+          0
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    }
+  },
+  "tfidf_ng11_none": {
+    "config": {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": null,
+      "C": 4.0,
+      "min_df": 2,
+      "max_features": 100000,
+      "vocab_size": 10924
+    },
+    "val": {
+      "accuracy": 0.5651340996168582,
+      "macro_precision": 0.5016030039118332,
+      "macro_recall": 0.4109780623827855,
+      "macro_f1": 0.4226607736320965,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.4180327868852459,
+          "recall": 0.31875,
+          "f1": 0.3617021276595745,
+          "support": 160
+        },
+        "Ambivalent": {
+          "precision": 0.6161879895561357,
+          "recall": 0.7687296416938111,
+          "f1": 0.6840579710144927,
+          "support": 307
+        },
+        "Clear Non-Reply": {
+          "precision": 0.47058823529411764,
+          "recall": 0.14545454545454545,
+          "f1": 0.2222222222222222,
+          "support": 55
+        }
+      },
+      "confusion_matrix": [
+        [
+          51,
+          107,
+          2
+        ],
+        [
+          64,
+          236,
+          7
+        ],
+        [
+          7,
+          40,
+          8
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "test": {
+      "accuracy": 0.6331168831168831,
+      "macro_precision": 0.4648777579010137,
+      "macro_recall": 0.3750999638438124,
+      "macro_f1": 0.37616802859890175,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.3023255813953488,
+          "recall": 0.16455696202531644,
+          "f1": 0.21311475409836064,
+          "support": 79
+        },
+        "Ambivalent": {
+          "precision": 0.6923076923076923,
+          "recall": 0.8737864077669902,
+          "f1": 0.7725321888412017,
+          "support": 206
+        },
+        "Clear Non-Reply": {
+          "precision": 0.4,
+          "recall": 0.08695652173913043,
+          "f1": 0.14285714285714285,
+          "support": 23
+        }
+      },
+      "confusion_matrix": [
+        [
+          13,
+          64,
+          2
+        ],
+        [
+          25,
+          180,
+          1
+        ],
+        [
+          5,
+          16,
+          2
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "test_lenient": {
+      "accuracy": 0.7597402597402597,
+      "macro_precision": 0.6190816935002982,
+      "macro_recall": 0.47076586332955156,
+      "macro_f1": 0.502354970073765,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.4418604651162791,
+          "recall": 0.3220338983050847,
+          "f1": 0.37254901960784315,
+          "support": 59
+        },
+        "Ambivalent": {
+          "precision": 0.8153846153846154,
+          "recall": 0.9137931034482759,
+          "f1": 0.8617886178861789,
+          "support": 232
+        },
+        "Clear Non-Reply": {
+          "precision": 0.6,
+          "recall": 0.17647058823529413,
+          "f1": 0.2727272727272727,
+          "support": 17
+        }
+      },
+      "confusion_matrix": [
+        [
+          19,
+          39,
+          1
+        ],
+        [
+          19,
+          212,
+          1
+        ],
+        [
+          5,
+          9,
+          3
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "top_features": {
+      "Clear Reply": [
+        "yes",
+        "no",
+        "than",
+        "think",
+        "spectrum",
+        "so",
+        "deal",
+        "executive",
+        "today",
+        "ambassador",
+        "we",
+        "sure",
+        "outstanding",
+        "negotiate",
+        "address",
+        "000",
+        "having",
+        "reaction",
+        "finish",
+        "fine",
+        "troops",
+        "video",
+        "poland",
+        "pass",
+        "list"
+      ],
+      "Ambivalent": [
+        "call",
+        "called",
+        "jeff",
+        "and",
+        "country",
+        "met",
+        "expect",
+        "believe",
+        "syria",
+        "first",
+        "right",
+        "hoax",
+        "detail",
+        "afghanistan",
+        "sir",
+        "only",
+        "leaving",
+        "concessions",
+        "political",
+        "trade",
+        "security",
+        "happy",
+        "playing",
+        "how",
+        "everybody"
+      ],
+      "Clear Non-Reply": [
+        "don",
+        "know",
+        "questions",
+        "question",
+        "stuffed",
+        "comment",
+        "what",
+        "yet",
+        "transcript",
+        "you",
+        "ukrainian",
+        "again",
+        "soon",
+        "invited",
+        "tell",
+        "talk",
+        "lesley",
+        "to",
+        "translation",
+        "pardons",
+        "briefing",
+        "me",
+        "sep",
+        "authorized",
+        "going"
+      ]
+    }
+  },
+  "tfidf_ng11_bal": {
+    "config": {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": "balanced",
+      "C": 1.0,
+      "min_df": 2,
+      "max_features": 100000,
+      "vocab_size": 10924
+    },
+    "val": {
+      "accuracy": 0.5344827586206896,
+      "macro_precision": 0.47280209502431725,
+      "macro_recall": 0.5090631477642878,
+      "macro_f1": 0.48509674565168465,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.40606060606060607,
+          "recall": 0.41875,
+          "f1": 0.4123076923076923,
+          "support": 160
+        },
+        "Ambivalent": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5993485342019544,
+          "f1": 0.6312178387650086,
+          "support": 307
+        },
+        "Clear Non-Reply": {
+          "precision": 0.345679012345679,
+          "recall": 0.509090909090909,
+          "f1": 0.4117647058823529,
+          "support": 55
+        }
+      },
+      "confusion_matrix": [
+        [
+          67,
+          75,
+          18
+        ],
+        [
+          88,
+          184,
+          35
+        ],
+        [
+          10,
+          17,
+          28
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "test": {
+      "accuracy": 0.5422077922077922,
+      "macro_precision": 0.42169072928235235,
+      "macro_recall": 0.45359985608768677,
+      "macro_f1": 0.43331670261404004,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.25,
+          "recall": 0.26582278481012656,
+          "f1": 0.25766871165644173,
+          "support": 79
+        },
+        "Ambivalent": {
+          "precision": 0.7120418848167539,
+          "recall": 0.6601941747572816,
+          "f1": 0.6851385390428212,
+          "support": 206
+        },
+        "Clear Non-Reply": {
+          "precision": 0.30303030303030304,
+          "recall": 0.43478260869565216,
+          "f1": 0.35714285714285715,
+          "support": 23
+        }
+      },
+      "confusion_matrix": [
+        [
+          21,
+          48,
+          10
+        ],
+        [
+          57,
+          136,
+          13
+        ],
+        [
+          6,
+          7,
+          10
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "test_lenient": {
+      "accuracy": 0.6558441558441559,
+      "macro_precision": 0.5133590958198287,
+      "macro_recall": 0.5777183600713013,
+      "macro_f1": 0.5338592947502115,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.36904761904761907,
+          "recall": 0.45588235294117646,
+          "f1": 0.40789473684210525,
+          "support": 68
+        },
+        "Ambivalent": {
+          "precision": 0.837696335078534,
+          "recall": 0.7272727272727273,
+          "f1": 0.7785888077858881,
+          "support": 220
+        },
+        "Clear Non-Reply": {
+          "precision": 0.3333333333333333,
+          "recall": 0.55,
+          "f1": 0.41509433962264153,
+          "support": 20
+        }
+      },
+      "confusion_matrix": [
+        [
+          31,
+          28,
+          9
+        ],
+        [
+          47,
+          160,
+          13
+        ],
+        [
+          6,
+          3,
+          11
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "top_features": {
+      "Clear Reply": [
+        "yes",
+        "no",
+        "than",
+        "think",
+        "we",
+        "deal",
+        "did",
+        "so",
+        "more",
+        "troops",
+        "today",
+        "absolutely",
+        "000",
+        "finish",
+        "party",
+        "having",
+        "am",
+        "sure",
+        "poland",
+        "permission",
+        "consistent",
+        "negotiate",
+        "executive",
+        "always",
+        "come"
+      ],
+      "Ambivalent": [
+        "believe",
+        "and",
+        "call",
+        "sir",
+        "country",
+        "called",
+        "jeff",
+        "right",
+        "how",
+        "only",
+        "states",
+        "hoax",
+        "security",
+        "first",
+        "great",
+        "this",
+        "political",
+        "presence",
+        "expect",
+        "syria",
+        "many",
+        "afghanistan",
+        "said",
+        "leave",
+        "president"
+      ],
+      "Clear Non-Reply": [
+        "don",
+        "know",
+        "question",
+        "you",
+        "questions",
+        "stuffed",
+        "comment",
+        "yet",
+        "transcript",
+        "what",
+        "again",
+        "ukrainian",
+        "to",
+        "sep",
+        "tell",
+        "me",
+        "talk",
+        "soon",
+        "going",
+        "briefing",
+        "pardons",
+        "lesley",
+        "invited",
+        "answer",
+        "haven"
+      ]
+    }
+  },
+  "tfidf_ng12_none": {
+    "config": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": null,
+      "C": 4.0,
+      "min_df": 2,
+      "max_features": 100000,
+      "vocab_size": 100000
+    },
+    "val": {
+      "accuracy": 0.6015325670498084,
+      "macro_precision": 0.612173214912941,
+      "macro_recall": 0.40271752541703676,
+      "macro_f1": 0.4017295415839268,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.5068493150684932,
+          "recall": 0.23125,
+          "f1": 0.31759656652360513,
+          "support": 160
+        },
+        "Ambivalent": {
+          "precision": 0.6153846153846154,
+          "recall": 0.8859934853420195,
+          "f1": 0.7263017356475301,
+          "support": 307
+        },
+        "Clear Non-Reply": {
+          "precision": 0.7142857142857143,
+          "recall": 0.09090909090909091,
+          "f1": 0.16129032258064516,
+          "support": 55
+        }
+      },
+      "confusion_matrix": [
+        [
+          37,
+          122,
+          1
+        ],
+        [
+          34,
+          272,
+          1
+        ],
+        [
+          2,
+          48,
+          5
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "test": {
+      "accuracy": 0.6785714285714286,
+      "macro_precision": 0.7371762740183794,
+      "macro_recall": 0.392551112915952,
+      "macro_f1": 0.3927902240325865,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.5238095238095238,
+          "recall": 0.13924050632911392,
+          "f1": 0.22,
+          "support": 79
+        },
+        "Ambivalent": {
+          "precision": 0.6877192982456141,
+          "recall": 0.9514563106796117,
+          "f1": 0.7983706720977597,
+          "support": 206
+        },
+        "Clear Non-Reply": {
+          "precision": 1.0,
+          "recall": 0.08695652173913043,
+          "f1": 0.16,
+          "support": 23
+        }
+      },
+      "confusion_matrix": [
+        [
+          11,
+          68,
+          0
+        ],
+        [
+          10,
+          196,
+          0
+        ],
+        [
+          0,
+          21,
+          2
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "test_lenient": {
+      "accuracy": 0.8084415584415584,
+      "macro_precision": 0.8280701754385964,
+      "macro_recall": 0.45610587002096437,
+      "macro_f1": 0.5004305145481617,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.6666666666666666,
+          "recall": 0.2641509433962264,
+          "f1": 0.3783783783783784,
+          "support": 53
+        },
+        "Ambivalent": {
+          "precision": 0.8175438596491228,
+          "recall": 0.9708333333333333,
+          "f1": 0.8876190476190476,
+          "support": 240
+        },
+        "Clear Non-Reply": {
+          "precision": 1.0,
+          "recall": 0.13333333333333333,
+          "f1": 0.23529411764705882,
+          "support": 15
+        }
+      },
+      "confusion_matrix": [
+        [
+          14,
+          39,
+          0
+        ],
+        [
+          7,
+          233,
+          0
+        ],
+        [
+          0,
+          13,
+          2
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "top_features": {
+      "Clear Reply": [
+        "sep no",
+        "yes",
+        "sep yes",
+        "no",
+        "sep sure",
+        "no not",
+        "sep go",
+        "deal",
+        "think",
+        "sep absolutely",
+        "think they",
+        "sep do",
+        "more than",
+        "than",
+        "absolutely",
+        "so",
+        "today",
+        "sep oh",
+        "we would",
+        "video",
+        "ambassador",
+        "we",
+        "not at",
+        "we did",
+        "did"
+      ],
+      "Ambivalent": [
+        "and",
+        "sep well",
+        "called",
+        "believe",
+        "sep okay",
+        "country",
+        "yes please",
+        "call",
+        "if you",
+        "right",
+        "jeff",
+        "of that",
+        "syria",
+        "expect",
+        "information about",
+        "you do",
+        "and ve",
+        "you believe",
+        "sir",
+        "what can",
+        "do about",
+        "president",
+        "house sep",
+        "president of",
+        "political"
+      ],
+      "Clear Non-Reply": [
+        "don know",
+        "don",
+        "sep don",
+        "you",
+        "question",
+        "talk about",
+        "sep sorry",
+        "to comment",
+        "good question",
+        "sep",
+        "not be",
+        "you talking",
+        "know",
+        "to",
+        "ask them",
+        "on that",
+        "not going",
+        "questions",
+        "what",
+        "sep won",
+        "comment on",
+        "sep that",
+        "you stuffed",
+        "transcript",
+        "are sep"
+      ]
+    }
+  },
+  "tfidf_ng12_bal": {
+    "config": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "C": 1.0,
+      "min_df": 2,
+      "max_features": 100000,
+      "vocab_size": 100000
+    },
+    "val": {
+      "accuracy": 0.5593869731800766,
+      "macro_precision": 0.5005298206877082,
+      "macro_recall": 0.4983040914026256,
+      "macro_f1": 0.4993943985914324,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.4240506329113924,
+          "recall": 0.41875,
+          "f1": 0.42138364779874216,
+          "support": 160
+        },
+        "Ambivalent": {
+          "precision": 0.6516129032258065,
+          "recall": 0.6579804560260586,
+          "f1": 0.6547811993517018,
+          "support": 307
+        },
+        "Clear Non-Reply": {
+          "precision": 0.42592592592592593,
+          "recall": 0.41818181818181815,
+          "f1": 0.42201834862385323,
+          "support": 55
+        }
+      },
+      "confusion_matrix": [
+        [
+          67,
+          85,
+          8
+        ],
+        [
+          82,
+          202,
+          23
+        ],
+        [
+          9,
+          23,
+          23
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "test": {
+      "accuracy": 0.5487012987012987,
+      "macro_precision": 0.4210571184995737,
+      "macro_recall": 0.4208134964102071,
+      "macro_f1": 0.42076522714252634,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.25882352941176473,
+          "recall": 0.27848101265822783,
+          "f1": 0.2682926829268293,
+          "support": 79
+        },
+        "Ambivalent": {
+          "precision": 0.7,
+          "recall": 0.6796116504854369,
+          "f1": 0.6896551724137931,
+          "support": 206
+        },
+        "Clear Non-Reply": {
+          "precision": 0.30434782608695654,
+          "recall": 0.30434782608695654,
+          "f1": 0.30434782608695654,
+          "support": 23
+        }
+      },
+      "confusion_matrix": [
+        [
+          22,
+          51,
+          6
+        ],
+        [
+          56,
+          140,
+          10
+        ],
+        [
+          7,
+          9,
+          7
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "test_lenient": {
+      "accuracy": 0.6785714285714286,
+      "macro_precision": 0.5298635976129582,
+      "macro_recall": 0.5550790814638343,
+      "macro_f1": 0.5396670820992295,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.4117647058823529,
+          "recall": 0.5072463768115942,
+          "f1": 0.45454545454545453,
+          "support": 69
+        },
+        "Ambivalent": {
+          "precision": 0.83,
+          "recall": 0.7579908675799086,
+          "f1": 0.7923627684964201,
+          "support": 219
+        },
+        "Clear Non-Reply": {
+          "precision": 0.34782608695652173,
+          "recall": 0.4,
+          "f1": 0.37209302325581395,
+          "support": 20
+        }
+      },
+      "confusion_matrix": [
+        [
+          35,
+          29,
+          5
+        ],
+        [
+          43,
+          166,
+          10
+        ],
+        [
+          7,
+          5,
+          8
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "top_features": {
+      "Clear Reply": [
+        "sep no",
+        "yes",
+        "sep yes",
+        "no",
+        "sep sure",
+        "no not",
+        "sep go",
+        "no no",
+        "than",
+        "deal",
+        "think",
+        "we",
+        "more than",
+        "did",
+        "absolutely",
+        "so",
+        "no we",
+        "more",
+        "sep do",
+        "we had",
+        "sep absolutely",
+        "follow up",
+        "not at",
+        "troops",
+        "we did"
+      ],
+      "Ambivalent": [
+        "and",
+        "sep okay",
+        "believe",
+        "that the",
+        "country",
+        "right",
+        "if you",
+        "sir sep",
+        "this",
+        "called",
+        "states",
+        "call",
+        "sir",
+        "how",
+        "sep well",
+        "that we",
+        "president",
+        "of that",
+        "mr",
+        "of all",
+        "many",
+        "jeff",
+        "political",
+        "are not",
+        "security"
+      ],
+      "Clear Non-Reply": [
+        "don know",
+        "don",
+        "sep don",
+        "you",
+        "question",
+        "sep",
+        "to comment",
+        "not be",
+        "talk about",
+        "know",
+        "sep sorry",
+        "you talking",
+        "good question",
+        "to",
+        "not going",
+        "sep that",
+        "on that",
+        "questions",
+        "you stuffed",
+        "comment on",
+        "stuffed",
+        "ask them",
+        "me",
+        "sep won",
+        "what"
+      ]
+    }
+  },
+  "best_tfidf": "tfidf_ng12_bal"
+}

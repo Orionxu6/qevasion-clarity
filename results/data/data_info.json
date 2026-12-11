@@ -1,0 +1,214 @@
+{
+  "qevasion": {
+    "dataset": "ailsntua/QEvasion",
+    "loaded_at": "2026-12-09T17:58:19.840201",
+    "splits": {
+      "train": 3448,
+      "test": 308
+    },
+    "columns": [
+      "title",
+      "date",
+      "president",
+      "url",
+      "question_order",
+      "interview_question",
+      "interview_answer",
+      "gpt3.5_summary",
+      "gpt3.5_prediction",
+      "question",
+      "annotator_id",
+      "annotator1",
+      "annotator2",
+      "annotator3",
+      "inaudible",
+      "multiple_questions",
+      "affirmative_questions",
+      "index",
+      "clarity_label",
+      "evasion_label"
+    ],
+    "fingerprint": {
+      "train": "92ce491b290351cd",
+      "test": "e2c1f1e8906f8c90"
+    },
+    "quality": {
+      "train_full": {
+        "n": 3448,
+        "empty_question": 0,
+        "empty_answer": 0,
+        "missing_clarity": 0,
+        "missing_evasion": 0,
+        "duplicate_qa_pairs": 76,
+        "clarity_raw_values": {
+          "Ambivalent": 2040,
+          "Clear Reply": 1052,
+          "Clear Non-Reply": 356
+        },
+        "evasion_raw_values": {
+          "Explicit": 1052,
+          "Dodging": 706,
+          "Implicit": 488,
+          "General": 386,
+          "Deflection": 381,
+          "Declining to answer": 145,
+          "Claims ignorance": 119,
+          "Clarification": 92,
+          "Partial/half-answer": 79
+        },
+        "clarity_dist": {
+          "Ambivalent": 2040,
+          "Clear Reply": 1052,
+          "Clear Non-Reply": 356
+        },
+        "evasion_dist": {
+          "Explicit": 1052,
+          "Dodging": 706,
+          "Implicit": 488,
+          "General": 386,
+          "Deflection": 381,
+          "Declining to answer": 145,
+          "Claims ignorance": 119,
+          "Clarification": 92,
+          "Partial/half-answer": 79
+        },
+        "annotators_per_item": {
+          "0": 3448
+        },
+        "annotator_raw_values": {
+          "None": 10344
+        },
+        "taxonomy_consistency": 1.0
+      },
+      "test": {
+        "n": 308,
+        "empty_question": 0,
+        "empty_answer": 0,
+        "missing_clarity": 0,
+        "missing_evasion": 0,
+        "duplicate_qa_pairs": 0,
+        "clarity_raw_values": {
+          "Ambivalent": 206,
+          "Clear Reply": 79,
+          "Clear Non-Reply": 23
+        },
+        "evasion_raw_values": {
+          "": 308
+        },
+        "clarity_dist": {
+          "Ambivalent": 206,
+          "Clear Reply": 79,
+          "Clear Non-Reply": 23
+        },
+        "evasion_dist": {
+          "Explicit": 91,
+          "Implicit": 60,
+          "Dodging": 54,
+          "General": 52,
+          "Deflection": 21,
+          "Declining to answer": 12,
+          "Claims ignorance": 8,
+          "Partial/half-answer": 6,
+          "Clarification": 4
+        },
+        "annotators_per_item": {
+          "3": 308
+        },
+        "annotator_raw_values": {
+          "Explicit": 239,
+          "Implicit": 175,
+          "Dodging": 173,
+          "General": 172,
+          "Deflection": 75,
+          "Declining to answer": 33,
+          "Claims ignorance": 27,
+          "Partial/half-answer": 18,
+          "Clarification": 12
+        },
+        "taxonomy_consistency": 0.9577922077922078
+      }
+    },
+    "split_sizes": {
+      "train": 2926,
+      "val": 522,
+      "test": 308
+    },
+    "split_clarity_dist": {
+      "train": {
+        "Ambivalent": 1733,
+        "Clear Reply": 892,
+        "Clear Non-Reply": 301
+      },
+      "val": {
+        "Ambivalent": 307,
+        "Clear Reply": 160,
+        "Clear Non-Reply": 55
+      },
+      "test": {
+        "Ambivalent": 206,
+        "Clear Reply": 79,
+        "Clear Non-Reply": 23
+      }
+    },
+    "title_overlap": {
+      "train_val": 0,
+      "trainfull_test": 39,
+      "trainfull_test_rows_in_shared_interviews": 118,
+      "title_based_n_groups_trainfull": 175,
+      "largest_title_group_rows": 1626,
+      "n_groups": {
+        "train": 243,
+        "val": 44,
+        "test": 56
+      }
+    },
+    "qa_pair_overlap_trainfull_test": 0,
+    "answer_overlap_trainfull_test": 2
+  },
+  "wildguardmix": {
+    "dataset": "allenai/wildguardmix",
+    "source": {
+      "local_files": [
+        "train/wildguard_train.parquet",
+        "test/wildguard_test.parquet"
+      ]
+    },
+    "loaded_at": "2026-12-09T17:58:20.409106",
+    "raw_sizes": {
+      "train": 86759,
+      "test": 1725
+    },
+    "columns": [
+      "prompt",
+      "adversarial",
+      "response",
+      "prompt_harm_label",
+      "response_refusal_label",
+      "response_harm_label",
+      "subcategory"
+    ],
+    "usable_sizes": {
+      "train": 37934,
+      "test": 1720
+    },
+    "split_sizes": {
+      "train": 9000,
+      "val": 1000,
+      "test": 1720
+    },
+    "label_dist": {
+      "train": {
+        "refusal": 4503,
+        "compliance": 4497
+      },
+      "val": {
+        "compliance": 500,
+        "refusal": 500
+      },
+      "test": {
+        "compliance": 1157,
+        "refusal": 563
+      }
+    }
+  }
+}

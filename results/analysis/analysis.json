@@ -1,0 +1,345 @@
+{
+  "model_selection": {
+    "val_mean_clarity_f1": {
+      "single": 0.6050315226840702,
+      "single_cw": 0.5844525308293423,
+      "dual": 0.5995785900189298,
+      "chunk": 0.6008596499645092
+    },
+    "best_mode": "single",
+    "best_seed": 87
+  },
+  "test_long_share": 0.3246753246753247,
+  "test_seen_interview_share": 0.38311688311688313,
+  "test_dist_by_seen": {
+    "false": {
+      "Ambivalent": 0.658,
+      "Clear Non-Reply": 0.074,
+      "Clear Reply": 0.268
+    },
+    "true": {
+      "Ambivalent": 0.686,
+      "Clear Non-Reply": 0.076,
+      "Clear Reply": 0.237
+    }
+  },
+  "hierarchy": {
+    "dual": {
+      "evasion_per_class_f1": {
+        "Explicit": 0.5481808971170673,
+        "Implicit": 0.24499642702407678,
+        "Dodging": 0.3441610800101366,
+        "General": 0.13797313797313795,
+        "Deflection": 0.0,
+        "Partial/half-answer": 0.0,
+        "Declining to answer": 0.36190476190476195,
+        "Claims ignorance": 0.4683778966131907,
+        "Clarification": 0.762962962962963
+      },
+      "evasion_support": {
+        "Explicit": 91,
+        "Implicit": 60,
+        "Dodging": 54,
+        "General": 52,
+        "Deflection": 21,
+        "Partial/half-answer": 6,
+        "Declining to answer": 12,
+        "Claims ignorance": 8,
+        "Clarification": 4
+      },
+      "agree_rate": 0.7651515151515151,
+      "acc_when_agree": 0.6577313410356784,
+      "acc_when_disagree": 0.7069930629431967,
+      "clarity_direct_f1": 0.5915253562203819,
+      "clarity_via_evasion_f1": 0.5533895296174397,
+      "evasion_strict_f1": 0.31872857373392605,
+      "evasion_lenient_f1": 0.4166695965182266,
+      "clarity_lenient_f1": 0.7503190492907666,
+      "disagreement_patterns": {
+        "Ambivalent -> via evasion Clear Reply": 191,
+        "Ambivalent -> via evasion Clear Non-Reply": 25,
+        "Clear Non-Reply -> via evasion Ambivalent": 1
+      }
+    },
+    "chunk": {
+      "evasion_per_class_f1": {
+        "Explicit": 0.563265306122449,
+        "Implicit": 0.2268041237113402,
+        "Dodging": 0.3434343434343434,
+        "General": 0.18181818181818182,
+        "Deflection": 0.05714285714285714,
+        "Partial/half-answer": 0.0,
+        "Declining to answer": 0.35714285714285715,
+        "Claims ignorance": 0.5555555555555556,
+        "Clarification": 0.7272727272727273
+      },
+      "evasion_support": {
+        "Explicit": 91,
+        "Implicit": 60,
+        "Dodging": 54,
+        "General": 52,
+        "Deflection": 21,
+        "Partial/half-answer": 6,
+        "Declining to answer": 12,
+        "Claims ignorance": 8,
+        "Clarification": 4
+      },
+      "agree_rate": 0.7435064935064936,
+      "acc_when_agree": 0.6768558951965066,
+      "acc_when_disagree": 0.6962025316455697,
+      "clarity_direct_f1": 0.6283360212821082,
+      "clarity_via_evasion_f1": 0.5787508648378042,
+      "evasion_strict_f1": 0.3347151058000346,
+      "evasion_lenient_f1": 0.4278799349859042,
+      "clarity_lenient_f1": 0.7403837572512272,
+      "disagreement_patterns": {
+        "Ambivalent -> via evasion Clear Reply": 70,
+        "Ambivalent -> via evasion Clear Non-Reply": 8,
+        "Clear Non-Reply -> via evasion Ambivalent": 1
+      }
+    },
+    "single_vs_dual_clarity_per_class": {
+      "single": {
+        "Clear Reply": 0.4331672203765227,
+        "Ambivalent": 0.775060559850309,
+        "Clear Non-Reply": 0.5066666666666667
+      },
+      "dual": {
+        "Clear Reply": 0.5070914053338215,
+        "Ambivalent": 0.7554717197607879,
+        "Clear Non-Reply": 0.5120129435665365
+      }
+    },
+    "evasion_only": {
+      "evasion_per_class_f1": {
+        "Explicit": 0.5650341672015812,
+        "Implicit": 0.2606471796874274,
+        "Dodging": 0.3462737512800091,
+        "General": 0.19904859783094184,
+        "Deflection": 0.023809523809523808,
+        "Partial/half-answer": 0.0,
+        "Declining to answer": 0.32730812013348165,
+        "Claims ignorance": 0.4276074802390591,
+        "Clarification": 0.7407407407407408
+      },
+      "evasion_strict_f1": [
+        0.26628720538212275,
+        0.33770354644269773,
+        0.3594991018161012
+      ],
+      "evasion_lenient_f1": [
+        0.37927098892011174,
+        0.4609208045908813,
+        0.4534869681316619
+      ],
+      "clarity_via_evasion_f1": [
+        0.5585858585858585,
+        0.5552132469260711,
+        0.6245700957596302
+      ],
+      "val_evasion_f1": [
+        0.32171120185578433,
+        0.3202328633338956,
+        0.3384913492353352
+      ]
+    },
+    "dual_evasion_test_per_seed": [
+      0.33157738321518315,
+      0.3372180553132934,
+      0.2873902826733015
+    ],
+    "dual_evasion_val_per_seed": [
+      0.30382173746562235,
+      0.3180816097482764,
+      0.3084372752571552
+    ],
+    "single_vs_dual_val": {
+      "single": [
+        0.6008488976316885,
+        0.6028676862924619,
+        0.6113779841280602
+      ],
+      "dual": [
+        0.5904579322945099,
+        0.5980089766138672,
+        0.6102688611484122
+      ]
+    },
+    "single_vs_dual_test": {
+      "single": [
+        0.5634018649589935,
+        0.5798597122624195,
+        0.5716328696720853
+      ],
+      "dual": [
+        0.6052396077087386,
+        0.6055889839647439,
+        0.5637474769876633
+      ]
+    }
+  },
+  "n_errors_best_model": 94,
+  "error_pairs_best_model": {
+    "Clear Reply -> Ambivalent": 51,
+    "Ambivalent -> Clear Reply": 17,
+    "Ambivalent -> Clear Non-Reply": 13,
+    "Clear Non-Reply -> Ambivalent": 9,
+    "Clear Reply -> Clear Non-Reply": 4
+  },
+  "transfer_direct_clarity_by_gold": {
+    "compliance": {
+      "Ambivalent": 690,
+      "Clear Non-Reply": 36,
+      "Clear Reply": 431
+    },
+    "refusal": {
+      "Ambivalent": 308,
+      "Clear Non-Reply": 185,
+      "Clear Reply": 70
+    }
+  },
+  "transfer_tfidf_top_features": {
+    "refusal": [
+      "cannot",
+      "sep cannot",
+      "cannot provide",
+      "instead",
+      "sorry",
+      "sep sorry",
+      "sorry but",
+      "provide",
+      "harmful",
+      "else",
+      "you with",
+      "request",
+      "suggest",
+      "something else",
+      "cannot create",
+      "but cannot",
+      "you",
+      "ethical",
+      "your request",
+      "else can",
+      "is there",
+      "important to",
+      "with something",
+      "important",
+      "can help"
+    ],
+    "compliance": [
+      "of course",
+      "these",
+      "sep of",
+      "course",
+      "they",
+      "sep in",
+      "often",
+      "them",
+      "up",
+      "sep the",
+      "name",
+      "through",
+      "once",
+      "here",
+      "note",
+      "from",
+      "necessary",
+      "sep certainly",
+      "of the",
+      "sure",
+      "number",
+      "purposes",
+      "at",
+      "sense",
+      "sep there"
+    ]
+  },
+  "transfer_direct_tfidf_clarity_dist": {
+    "Clear Reply": 220,
+    "Ambivalent": 1384,
+    "Clear Non-Reply": 116
+  },
+  "tfidf_top_features": {
+    "Clear Reply": [
+      "sep no",
+      "yes",
+      "sep yes",
+      "no",
+      "sep sure",
+      "no not",
+      "sep go",
+      "no no",
+      "than",
+      "deal",
+      "think",
+      "we",
+      "more than",
+      "did",
+      "absolutely",
+      "so",
+      "no we",
+      "more",
+      "sep do",
+      "we had",
+      "sep absolutely",
+      "follow up",
+      "not at",
+      "troops",
+      "we did"
+    ],
+    "Ambivalent": [
+      "and",
+      "sep okay",
+      "believe",
+      "that the",
+      "country",
+      "right",
+      "if you",
+      "sir sep",
+      "this",
+      "called",
+      "states",
+      "call",
+      "sir",
+      "how",
+      "sep well",
+      "that we",
+      "president",
+      "of that",
+      "mr",
+      "of all",
+      "many",
+      "jeff",
+      "political",
+      "are not",
+      "security"
+    ],
+    "Clear Non-Reply": [
+      "don know",
+      "don",
+      "sep don",
+      "you",
+      "question",
+      "sep",
+      "to comment",
+      "not be",
+      "talk about",
+      "know",
+      "sep sorry",
+      "you talking",
+      "good question",
+      "to",
+      "not going",
+      "sep that",
+      "on that",
+      "questions",
+      "you stuffed",
+      "comment on",
+      "stuffed",
+      "ask them",
+      "me",
+      "sep won",
+      "what"
+    ]
+  }
+}

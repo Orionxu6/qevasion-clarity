@@ -1,0 +1,18 @@
+{
+  "dataset_name": "allenai/wildguardmix",
+  "splits": {"train": "wildguardtrain", "test": "wildguardtest"},
+  "local_dir": "data_raw/wildguardmix",
+  "text_a_column": "prompt",
+  "text_b_column": "response",
+  "label_column": "response_refusal_label",
+  "label_mapping": {"refusal": "refusal", "compliance": "compliance"},
+  "group_column": "subcategory",
+  "group_missing": "na",
+  "extra_columns": {"adversarial": "adversarial", "prompt_harm": "prompt_harm_label"},
+  "direct_transfer_mapping": {
+    "Clear Non-Reply": "refusal",
+    "Ambivalent": "compliance",
+    "Clear Reply": "compliance"
+  },
+  "note": "gated dataset: accept the terms on HuggingFace first; rows without a response or refusal label are dropped"
+}

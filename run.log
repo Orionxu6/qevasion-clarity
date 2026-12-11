@@ -1,0 +1,96 @@
+=== 17:58:13 01_data
+=== 17:58:20 01_data exit=0
+[17:58:20] QEvasion splits: {'train': 2926, 'val': 522, 'test': 308}; title overlap {'train_val': 0, 'trainfull_test': 39, 'trainfull_test_rows_in_shared_interviews': 118, 'title_based_n_groups_trainfull': 175, 'largest_title_group_rows': 1626, 'n_groups': {'train': 243, 'val': 44, 'test': 56}}
+[17:58:20] loading WildGuardMix from local parquet: ['~/nlp/qevasion-clarity/data_raw/wildguardmix/train/wildguard_train.parquet', '~/nlp/qevasion-clarity/data_raw/wildguardmix/test/wildguard_test.parquet']
+[17:58:20] WildGuardMix splits: {'train': 9000, 'val': 1000, 'test': 1720}
+=== 17:58:20 02_eda
+=== 17:58:31 02_eda exit=0
+  pct = cnt.div(cnt.sum(1), axis=0) * 100
+Token indices sequence length is longer than the specified maximum sequence length for this model (582 > 512). Running this sequence through the model will result in indexing errors
+[17:58:31] EDA done
+=== 17:58:31 03_tfidf
+=== 17:59:27 03_tfidf exit=0
+[17:59:10] tfidf_ng12_none: C=4.0 val F1 0.4017 test F1 0.3928
+[17:59:26] tfidf_ng12_bal: C=1.0 val F1 0.4994 test F1 0.4208
+[17:59:26] best TF-IDF on val: tfidf_ng12_bal
+=== 17:59:27 04_single_s13
+=== 18:01:58 04_single_s13 exit=0
+[18:01:55] [qevasion_single_s13] epoch 4: loss 0.5258 val {'clarity': 0.5998875149989932} (35s)
+[18:01:55] [qevasion_single_s13] early stop at epoch 4
+[18:01:58] [qevasion_single_s13] TEST clarity macro-F1 0.5634
+=== 18:01:58 04_single_s42
+=== 18:05:05 04_single_s42 exit=0
+[18:04:27] [qevasion_single_s42] epoch 4: loss 0.5699 val {'clarity': 0.5842066065543247} (35s)
+[18:05:02] [qevasion_single_s42] epoch 5: loss 0.4423 val {'clarity': 0.6028676862924619} (35s)
+[18:05:05] [qevasion_single_s42] TEST clarity macro-F1 0.5799
+=== 18:05:05 04_single_s87
+=== 18:08:12 04_single_s87 exit=0
+[18:08:08] [qevasion_single_s87] epoch 5: loss 0.4406 val {'clarity': 0.5922375496843583} (35s)
+[18:08:08] [qevasion_single_s87] early stop at epoch 5
+[18:08:11] [qevasion_single_s87] TEST clarity macro-F1 0.5716
+=== 18:08:12 05_dual_s13
+=== 18:11:18 05_dual_s13 exit=0
+[18:10:40] [qevasion_dual_s13] epoch 4: loss 1.9269 val {'clarity': 0.5753340627785207, 'evasion': 0.2671468191181453} (35s)
+[18:11:15] [qevasion_dual_s13] epoch 5: loss 1.7133 val {'clarity': 0.5904579322945099, 'evasion': 0.30382173746562235} (35s)
+[18:11:18] [qevasion_dual_s13] TEST clarity macro-F1 0.6052 evasion macro-F1 0.3316 clarity_via_evasion macro-F1 0.5560
+=== 18:11:18 05_dual_s42
+=== 18:14:26 05_dual_s42 exit=0
+[18:13:47] [qevasion_dual_s42] epoch 4: loss 1.8815 val {'clarity': 0.5980808768144156, 'evasion': 0.2941017798412983} (35s)
+[18:14:23] [qevasion_dual_s42] epoch 5: loss 1.6310 val {'clarity': 0.5980089766138672, 'evasion': 0.3180816097482764} (35s)
+[18:14:25] [qevasion_dual_s42] TEST clarity macro-F1 0.6056 evasion macro-F1 0.3372 clarity_via_evasion macro-F1 0.5912
+=== 18:14:26 05_dual_s87
+=== 18:17:32 05_dual_s87 exit=0
+[18:16:54] [qevasion_dual_s87] epoch 4: loss 1.9269 val {'clarity': 0.6102688611484122, 'evasion': 0.3084372752571552} (35s)
+[18:17:29] [qevasion_dual_s87] epoch 5: loss 1.6841 val {'clarity': 0.5951562421796773, 'evasion': 0.313124416895549} (35s)
+[18:17:32] [qevasion_dual_s87] TEST clarity macro-F1 0.5637 evasion macro-F1 0.2874 clarity_via_evasion macro-F1 0.5130
+=== 18:17:32 05b_evasion_s13
+=== 18:20:39 05b_evasion_s13 exit=0
+[18:20:01] [qevasion_evasion_s13] epoch 4: loss 1.3163 val {'evasion': 0.2938313063936182} (35s)
+[18:20:36] [qevasion_evasion_s13] epoch 5: loss 1.1500 val {'evasion': 0.32171120185578433} (35s)
+[18:20:39] [qevasion_evasion_s13] TEST evasion macro-F1 0.2663 clarity_via_evasion macro-F1 0.5586
+=== 18:20:39 05b_evasion_s42
+=== 18:23:47 05b_evasion_s42 exit=0
+[18:23:08] [qevasion_evasion_s42] epoch 4: loss 1.2920 val {'evasion': 0.3151959148650609} (35s)
+[18:23:43] [qevasion_evasion_s42] epoch 5: loss 1.1235 val {'evasion': 0.3202328633338956} (35s)
+[18:23:46] [qevasion_evasion_s42] TEST evasion macro-F1 0.3377 clarity_via_evasion macro-F1 0.5552
+=== 18:23:47 05b_evasion_s87
+=== 18:26:54 05b_evasion_s87 exit=0
+[18:26:50] [qevasion_evasion_s87] epoch 5: loss 1.1172 val {'evasion': 0.32760874884542485} (35s)
+[18:26:50] [qevasion_evasion_s87] early stop at epoch 5
+[18:26:53] [qevasion_evasion_s87] TEST evasion macro-F1 0.3595 clarity_via_evasion macro-F1 0.6246
+=== 18:26:54 06_chunk_s42
+=== 18:32:44 06_chunk_s42 exit=0
+[18:31:32] [qevasion_chunk_s42] epoch 4: loss 1.8709 val {'clarity': 0.5865830041056628, 'evasion': 0.2959241293693474} (68s)
+[18:32:40] [qevasion_chunk_s42] epoch 5: loss 1.6242 val {'clarity': 0.6008596499645092, 'evasion': 0.3078945873483517} (68s)
+[18:32:44] [qevasion_chunk_s42] TEST clarity macro-F1 0.6283 evasion macro-F1 0.3347 clarity_via_evasion macro-F1 0.5788
+=== 18:32:44 06b_single_cw_s42
+=== 18:35:52 06b_single_cw_s42 exit=0
+[18:35:14] [qevasion_single_cw_s42] epoch 4: loss 0.5747 val {'clarity': 0.5678551660469239} (35s)
+[18:35:49] [qevasion_single_cw_s42] epoch 5: loss 0.4510 val {'clarity': 0.5844525308293423} (35s)
+[18:35:52] [qevasion_single_cw_s42] TEST clarity macro-F1 0.5675
+=== 18:35:52 07_transfer_tfidf
+=== 18:36:11 07_transfer_tfidf exit=0
+[18:36:11] majority: acc 0.3273 macro-F1 0.2466
+[18:36:11] direct_tfidf: acc 0.7180 macro-F1 0.5550
+[18:36:11] retrain_tfidf: acc 0.8924 macro-F1 0.8826
+=== 18:36:11 08_transfer_direct
+=== 18:36:24 08_transfer_direct exit=0
+Some weights of RobertaModel were not initialized from the model checkpoint at roberta-base and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[18:36:24] [direct transfer roberta] TEST macro-F1 0.6580
+=== 18:36:24 09_transfer_retrain
+=== 18:40:14 09_transfer_retrain exit=0
+[18:38:21] [wgm_retrain_s42] epoch 1: loss 0.2303 val {'refusal': 0.967999871999488} (107s)
+[18:40:07] [wgm_retrain_s42] epoch 2: loss 0.0779 val {'refusal': 0.9759984639016897} (106s)
+[18:40:13] [wgm_retrain_s42] TEST macro-F1 0.8933
+=== 18:40:14 10_summarize
+=== 18:40:15 10_summarize exit=0
+roberta_single_cw    0.6266   0.5425   0.6147    0.5675        0.5845            0.7117       1        0.0000
+    roberta_chunk    0.6818   0.6166   0.6422    0.6283        0.6009            0.7404       1        0.0000
+[18:40:15] summary written
+=== 18:40:15 11_analysis
+=== 18:40:21 11_analysis exit=0
+Token indices sequence length is longer than the specified maximum sequence length for this model (732 > 512). Running this sequence through the model will result in indexing errors
+[18:40:21] analysis written: analysis.json, error_candidates.csv, per_class_f1_all_models.csv, table4_best_by_val.csv, test_breakdown.csv, test_breakdown_runs.csv, transfer_by_adversarial.csv, val_by_president.csv
+ALL DONE 18:40:21
+CHAIN_END
