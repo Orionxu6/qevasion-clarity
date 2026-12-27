@@ -1,0 +1,310 @@
+{
+  "vote_support": {
+    "2": 150,
+    "3": 125,
+    "1": 33
+  },
+  "ties": 33,
+  "first_column_parent_mismatches": 13,
+  "labels": {
+    "any": {
+      "3": 33
+    },
+    "same_parent": {
+      "1": 2,
+      "3": 13,
+      "2": 18
+    }
+  },
+  "selections": {
+    "dual": [
+      5,
+      5,
+      5
+    ],
+    "fine": [
+      3,
+      5,
+      5
+    ],
+    "hier": [
+      3,
+      4,
+      4
+    ],
+    "chunk": [
+      5,
+      5,
+      5
+    ],
+    "first": [
+      5,
+      5,
+      5
+    ],
+    "repeat": [
+      5,
+      4,
+      5
+    ]
+  },
+  "prediction_ties": {
+    "dual": [
+      0,
+      1,
+      0
+    ],
+    "fine": [
+      1,
+      0,
+      0
+    ],
+    "hier": [
+      0,
+      0,
+      0
+    ],
+    "chunk": [
+      0,
+      0,
+      1
+    ],
+    "first": [
+      1,
+      0,
+      1
+    ],
+    "repeat": [
+      0,
+      1,
+      0
+    ]
+  },
+  "feasible_endpoints": 16,
+  "proofs": [
+    {
+      "rule": "any",
+      "a": "dual",
+      "b": "fine",
+      "endpoint": "lower",
+      "exact_value": "-8253040777800309109241688227406599/569742861988215269061629285750005620",
+      "delta": -0.014485553621505515,
+      "total_supports": 2254976,
+      "pruned": 2254976,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "any",
+      "a": "dual",
+      "b": "fine",
+      "endpoint": "upper",
+      "exact_value": "21221117817233123171/1486594827383043163500",
+      "delta": 0.014274984297227874,
+      "total_supports": 2254976,
+      "pruned": 2254976,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "any",
+      "a": "hier",
+      "b": "fine",
+      "endpoint": "lower",
+      "exact_value": "-775943267763622629323553436379/111256529388499729910491349133600",
+      "delta": -0.006974361613007764,
+      "total_supports": 2254976,
+      "pruned": 2254976,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "any",
+      "a": "hier",
+      "b": "fine",
+      "endpoint": "upper",
+      "exact_value": "342900535059563617889959/21457886013872030620497600",
+      "delta": 0.01598016388184215,
+      "total_supports": 2254976,
+      "pruned": 2254976,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "any",
+      "a": "chunk",
+      "b": "first",
+      "endpoint": "lower",
+      "exact_value": "-242253252885699085935008719/14524309516338070216289121600",
+      "delta": -0.016679157973960402,
+      "total_supports": 2254976,
+      "pruned": 2254975,
+      "exact_assignments": 1,
+      "infeasible": 0,
+      "search_nodes": 87,
+      "before_matching_gap": 1.7650135645637226e-20
+    },
+    {
+      "rule": "any",
+      "a": "chunk",
+      "b": "first",
+      "endpoint": "upper",
+      "exact_value": "4609145951425325935684008137/357075777639511240554743799300",
+      "delta": 0.012908033084446649,
+      "total_supports": 2254976,
+      "pruned": 2254976,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "any",
+      "a": "repeat",
+      "b": "chunk",
+      "endpoint": "lower",
+      "exact_value": "61953853847681727974630477/5771493601003467282464214696",
+      "delta": 0.010734457686466126,
+      "total_supports": 2254976,
+      "pruned": 2254976,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "any",
+      "a": "repeat",
+      "b": "chunk",
+      "endpoint": "upper",
+      "exact_value": "372896373847813914714929/12456214324710356133133200",
+      "delta": 0.02993657335423898,
+      "total_supports": 2254976,
+      "pruned": 2254976,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "same_parent",
+      "a": "dual",
+      "b": "fine",
+      "endpoint": "lower",
+      "exact_value": "-7170164573112173106332569579069/530896086445602187670154210315900",
+      "delta": -0.013505777789994799,
+      "total_supports": 17625,
+      "pruned": 17625,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "same_parent",
+      "a": "dual",
+      "b": "fine",
+      "endpoint": "upper",
+      "exact_value": "573349123101848334875322683/77453749803824698275244072800",
+      "delta": 0.007402470823608028,
+      "total_supports": 17625,
+      "pruned": 17625,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "same_parent",
+      "a": "hier",
+      "b": "fine",
+      "endpoint": "lower",
+      "exact_value": "-8192088264350193215244963823/4398838732718855989636048376400",
+      "delta": -0.001862329756127883,
+      "total_supports": 17625,
+      "pruned": 17625,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "same_parent",
+      "a": "hier",
+      "b": "fine",
+      "endpoint": "upper",
+      "exact_value": "24041702736615118705609969/1649389877601099277773729600",
+      "delta": 0.014576118759490497,
+      "total_supports": 17625,
+      "pruned": 17625,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "same_parent",
+      "a": "chunk",
+      "b": "first",
+      "endpoint": "lower",
+      "exact_value": "-161447715143158053100207153/19146992010677285880426431130",
+      "delta": -0.008432014545842345,
+      "total_supports": 17625,
+      "pruned": 17624,
+      "exact_assignments": 1,
+      "infeasible": 0,
+      "search_nodes": 64,
+      "before_matching_gap": 2.1820571662678354e-19
+    },
+    {
+      "rule": "same_parent",
+      "a": "chunk",
+      "b": "first",
+      "endpoint": "upper",
+      "exact_value": "9209967846223956645969137896/715337557418452896165072109275",
+      "delta": 0.012874995518844787,
+      "total_supports": 17625,
+      "pruned": 17625,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "same_parent",
+      "a": "repeat",
+      "b": "chunk",
+      "endpoint": "lower",
+      "exact_value": "2889402574374223946605799/257332438968362406350523360",
+      "delta": 0.01122828737005621,
+      "total_supports": 17625,
+      "pruned": 17625,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    },
+    {
+      "rule": "same_parent",
+      "a": "repeat",
+      "b": "chunk",
+      "endpoint": "upper",
+      "exact_value": "5057942960391846727/180091640854640831760",
+      "delta": 0.028085384398681308,
+      "total_supports": 17625,
+      "pruned": 17625,
+      "exact_assignments": 0,
+      "infeasible": 0,
+      "search_nodes": 1,
+      "before_matching_gap": 0.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "FacebookAI/roberta-large-mnli",
+  "revision": "2a8f12d27941090092df78e4ba6f0928eb5eac98",
+  "files": {
+    "config.json": {
+      "bytes": 688,
+      "blob": "2720f2d9d516d6cab2018518932f823713fa580d",
+      "sha256": null
+    },
+    "merges.txt": {
+      "bytes": 456318,
+      "blob": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+      "sha256": null
+    },
+    "model.safetensors": {
+      "bytes": 1425698116,
+      "blob": "7da41e853def7c01b92e5960c7cdea660c975e1e",
+      "sha256": "f4dbab1bceb16f9800f7b9a9c96b187d5400511b66982e4e845de920f69b89b5"
+    },
+    "tokenizer.json": {
+      "bytes": 1355863,
+      "blob": "ad0bcbeb288f0d1373d88e0762e66357f55b8311",
+      "sha256": null
+    },
+    "tokenizer_config.json": {
+      "bytes": 25,
+      "blob": "34ddbd64a4cd3f2d9d8a9120d3662d0bf91baead",
+      "sha256": null
+    },
+    "vocab.json": {
+      "bytes": 898823,
+      "blob": "5606f48548d99a9829d10a96cd364b816b02cd21",
+      "sha256": null
+    }
+  }
+}

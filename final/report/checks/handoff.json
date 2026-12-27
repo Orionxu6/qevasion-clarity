@@ -1,0 +1,16 @@
+[
+  {
+    "task": "qe",
+    "models": 25,
+    "configurations": 55,
+    "records": 16940,
+    "test_rows": 308
+  },
+  {
+    "task": "wgm",
+    "models": 23,
+    "configurations": 55,
+    "records": 94600,
+    "test_rows": 1720
+  }
+]

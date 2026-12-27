@@ -1,0 +1,16 @@
+{
+  "training_runs": 6,
+  "cpu_control_runs": 42,
+  "executed_folds": [
+    1,
+    2,
+    3
+  ],
+  "complete_neural_oof": false,
+  "design_folds": 7,
+  "frozen_epoch": 4,
+  "test_per_fold": 308,
+  "metrics": 72,
+  "paired_intervals": 72,
+  "val_snapshots": 78
+}

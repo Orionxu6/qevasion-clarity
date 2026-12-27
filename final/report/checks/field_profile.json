@@ -1,0 +1,207 @@
+{
+  "dataset": "ailsntua/QEvasion",
+  "fingerprint": {
+    "train": "92ce491b290351cd",
+    "test": "e2c1f1e8906f8c90"
+  },
+  "splits": {
+    "train": {
+      "n": 3448,
+      "fields": {
+        "title": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "date": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "president": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "url": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "question_order": {
+          "type": "int64",
+          "missing_ratio": 0.0
+        },
+        "interview_question": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "interview_answer": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "gpt3.5_summary": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "gpt3.5_prediction": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "question": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "annotator_id": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "annotator1": {
+          "type": "string",
+          "missing_ratio": 1.0
+        },
+        "annotator2": {
+          "type": "string",
+          "missing_ratio": 1.0
+        },
+        "annotator3": {
+          "type": "string",
+          "missing_ratio": 1.0
+        },
+        "inaudible": {
+          "type": "bool",
+          "missing_ratio": 0.0
+        },
+        "multiple_questions": {
+          "type": "bool",
+          "missing_ratio": 0.0
+        },
+        "affirmative_questions": {
+          "type": "bool",
+          "missing_ratio": 0.0
+        },
+        "index": {
+          "type": "int64",
+          "missing_ratio": 0.0
+        },
+        "clarity_label": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "evasion_label": {
+          "type": "string",
+          "missing_ratio": 0.0
+        }
+      },
+      "missing_core": 0,
+      "q_words_mean": 14.462006960556845,
+      "a_words_mean": 293.57221577726216,
+      "a_words_median": 207.0,
+      "clarity_raw": {
+        "Ambivalent": 2040,
+        "Clear Reply": 1052,
+        "Clear Non-Reply": 356
+      },
+      "clarity_mapped": {
+        "Ambivalent": "Ambivalent",
+        "Clear Reply": "Clear Reply",
+        "Clear Non-Reply": "Clear Non-Reply"
+      }
+    },
+    "test": {
+      "n": 308,
+      "fields": {
+        "title": {
+          "type": "string",
+          "missing_ratio": 1.0
+        },
+        "date": {
+          "type": "string",
+          "missing_ratio": 1.0
+        },
+        "president": {
+          "type": "string",
+          "missing_ratio": 1.0
+        },
+        "url": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "question_order": {
+          "type": "int64",
+          "missing_ratio": 0.0
+        },
+        "interview_question": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "interview_answer": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "gpt3.5_summary": {
+          "type": "string",
+          "missing_ratio": 1.0
+        },
+        "gpt3.5_prediction": {
+          "type": "string",
+          "missing_ratio": 1.0
+        },
+        "question": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "annotator_id": {
+          "type": "string",
+          "missing_ratio": 1.0
+        },
+        "annotator1": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "annotator2": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "annotator3": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "inaudible": {
+          "type": "bool",
+          "missing_ratio": 0.0
+        },
+        "multiple_questions": {
+          "type": "bool",
+          "missing_ratio": 0.0
+        },
+        "affirmative_questions": {
+          "type": "bool",
+          "missing_ratio": 0.0
+        },
+        "index": {
+          "type": "int64",
+          "missing_ratio": 0.0
+        },
+        "clarity_label": {
+          "type": "string",
+          "missing_ratio": 0.0
+        },
+        "evasion_label": {
+          "type": "string",
+          "missing_ratio": 1.0
+        }
+      },
+      "missing_core": 0,
+      "q_words_mean": 15.25974025974026,
+      "a_words_mean": 326.3084415584416,
+      "a_words_median": 291.5,
+      "clarity_raw": {
+        "Ambivalent": 206,
+        "Clear Reply": 79,
+        "Clear Non-Reply": 23
+      },
+      "clarity_mapped": {
+        "Ambivalent": "Ambivalent",
+        "Clear Reply": "Clear Reply",
+        "Clear Non-Reply": "Clear Non-Reply"
+      }
+    }
+  }
+}

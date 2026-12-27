@@ -1,0 +1,35 @@
+{
+  "gradient_delta": 1.3877787807814457e-17,
+  "train": {
+    "n": 2926,
+    "pair_over": 837,
+    "pair_equal": 0,
+    "multi": 841,
+    "residual": 99,
+    "common_truncated": 845,
+    "eligible": 619,
+    "matched_each_epoch": [
+      383,
+      383,
+      382,
+      383,
+      383
+    ]
+  },
+  "val": {
+    "n": 522,
+    "pair_over": 148,
+    "pair_equal": 0,
+    "multi": 148,
+    "residual": 14,
+    "common_truncated": 148
+  },
+  "test": {
+    "n": 308,
+    "pair_over": 100,
+    "pair_equal": 1,
+    "multi": 101,
+    "residual": 4,
+    "common_truncated": 101
+  }
+}

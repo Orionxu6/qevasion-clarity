@@ -1,0 +1,13 @@
+{
+  "systems": [
+    "single",
+    "main"
+  ],
+  "direct_readouts": 6,
+  "classifiers": 528,
+  "predictions": 908160,
+  "draws": 12,
+  "test_rows": 1720,
+  "membership": "4d406a0abd4b99728ab648b73ade4d394fb337055fa12a57bd9a2b2d335c62c6",
+  "prompts": 5233
+}

@@ -1,0 +1,6 @@
+2026-12-27T11:43:01+08:00
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+Python 3.11.18
+name, memory.total [MiB], driver_version
+NVIDIA GeForce RTX 4070, 12282 MiB, 560.94
+torch 2.14.1+cu126 cuda True 12.6

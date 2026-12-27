@@ -1,0 +1,12 @@
+{
+  "training_runs": 6,
+  "snapshots": 48,
+  "input_files": {
+    "train": "caa75220a936b6f569bb82f34cc6fc8aa2cf0c16ef06892629b099619904a5ba",
+    "val": "5c9f498454cbbd7e9bd8742adbdb3a5727c2f8486ba6548a00581ef36cc5801e",
+    "test": "ffc7fa64281bb20e178e5faac78813210c7de4d751c24fb0f24a60784d01d83b"
+  },
+  "summary_panels": 48,
+  "paired_intervals": 48,
+  "fixed_epoch": 5
+}

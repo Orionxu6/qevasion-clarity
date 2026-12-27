@@ -1,5 +1,19 @@
 # 对话问答回避检测与跨场景迁移（QEvasion → WildGuardMix）
 
+## [本次研究与复验结果](final/)
+
+相同回答下的不同子问题，模型能分清吗？从 [主结果和实验设计](final/README.md) 可查看九种设置的验证选择、访谈来源隔离、层级标签、长回答、模型规模、推断初始化和跨场景迁移。主要结果按固定划分和相同指标比较。训练池内的分折诊断与外部测试分别列出。
+
+[清晰度结果](final/report/tables/qe_results.csv) · [拒答检测](final/report/tables/wgm.csv) · [计算资源](final/report/tables/compute_groups.csv) · [复现步骤](final/GUIDE.md)
+
+用 Python 3.11 从仓库根目录执行 `python3 final/verify_report.py final/report`，即可离线复核文件摘要、混淆计数和分数。公开记录不含原始问答、逐题金标或模型权重。
+
+---
+
+## 早期版本
+
+以下保留首轮实验与原目录结构。复核本次工作请进入 [final](final/)。
+
 深圳大学《自然语言处理》实验与期末大作业代码。任务：给定政治访谈中的问题 `question` 与回答 `interview_answer`，预测回答清晰度 `clarity_label`（Clear Reply / Ambivalent / Clear Non-Reply），并以 9 类回避策略 `evasion_label` 作为层级辅助标签；再用统一的 `text_a / text_b / label / group` 字段适配器迁移到 WildGuardMix 拒答检测。
 
 ## 实验内容

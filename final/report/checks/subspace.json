@@ -1,0 +1,21 @@
+{
+  "sources": 3,
+  "draws": 12,
+  "budgets": [
+    8,
+    32,
+    128,
+    512
+  ],
+  "fits": 1344,
+  "test": 1720,
+  "decisions": 2311680,
+  "max_reconstruction": 6.217248937900877e-15,
+  "shared_fits": 576,
+  "max_projection_error": 1.0325074129013956e-14,
+  "zero_steps": 0,
+  "max_grad": 4.2539634320312714e-08,
+  "ties": 0,
+  "near_ties": 1,
+  "membership_hash": "4d406a0abd4b99728ab648b73ade4d394fb337055fa12a57bd9a2b2d335c62c6"
+}

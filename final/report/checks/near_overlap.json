@@ -1,0 +1,90 @@
+{
+  "qe_fit_val": {
+    "rows_left": 2926,
+    "rows_right": 522,
+    "near_Q_right": 1,
+    "near_Q_pairs": 1,
+    "near_QA_right": 0,
+    "near_QA_pairs": 0,
+    "exact_Q_right": 1,
+    "exact_A_right": 12,
+    "max_joint_given_question_sim_08": 0.0
+  },
+  "qe_fit_test": {
+    "rows_left": 2926,
+    "rows_right": 308,
+    "near_Q_right": 2,
+    "near_Q_pairs": 2,
+    "near_QA_right": 0,
+    "near_QA_pairs": 0,
+    "exact_Q_right": 2,
+    "exact_A_right": 3,
+    "max_joint_given_question_sim_08": 0.07800224466891134
+  },
+  "qe_val_test": {
+    "rows_left": 522,
+    "rows_right": 308,
+    "near_Q_right": 0,
+    "near_Q_pairs": 0,
+    "near_QA_right": 0,
+    "near_QA_pairs": 0,
+    "exact_Q_right": 0,
+    "exact_A_right": 1,
+    "max_joint_given_question_sim_08": 0.0
+  },
+  "clean_fit_val": {
+    "rows_left": 2315,
+    "rows_right": 488,
+    "near_Q_right": 1,
+    "near_Q_pairs": 1,
+    "near_QA_right": 0,
+    "near_QA_pairs": 0,
+    "exact_Q_right": 1,
+    "exact_A_right": 0,
+    "max_joint_given_question_sim_08": 0.0
+  },
+  "clean_fit_test": {
+    "rows_left": 2315,
+    "rows_right": 308,
+    "near_Q_right": 1,
+    "near_Q_pairs": 1,
+    "near_QA_right": 0,
+    "near_QA_pairs": 0,
+    "exact_Q_right": 1,
+    "exact_A_right": 0,
+    "max_joint_given_question_sim_08": 0.07800224466891134
+  },
+  "clean_val_test": {
+    "rows_left": 488,
+    "rows_right": 308,
+    "near_Q_right": 0,
+    "near_Q_pairs": 0,
+    "near_QA_right": 0,
+    "near_QA_pairs": 0,
+    "exact_Q_right": 0,
+    "exact_A_right": 0,
+    "max_joint_given_question_sim_08": 0.0
+  },
+  "wgm_fit_val": {
+    "rows_left": 34147,
+    "rows_right": 3787,
+    "near_Q_right": 0,
+    "near_Q_pairs": 0,
+    "near_QA_right": 0,
+    "near_QA_pairs": 0,
+    "exact_Q_right": 0,
+    "exact_A_right": 33,
+    "max_joint_given_question_sim_08": 0.0
+  },
+  "wgm_pool_test": {
+    "rows_left": 37934,
+    "rows_right": 1720,
+    "near_Q_right": 1,
+    "near_Q_pairs": 2,
+    "near_QA_right": 0,
+    "near_QA_pairs": 0,
+    "exact_Q_right": 1,
+    "exact_A_right": 9,
+    "max_joint_given_question_sim_08": 0.14684466019417475
+  }
+}

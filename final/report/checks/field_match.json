@@ -1,0 +1,22 @@
+{
+  "all": {
+    "n": 308,
+    "exact": 81,
+    "normalized": 130
+  },
+  "absent": {
+    "n": 126,
+    "exact": 37,
+    "normalized": 54
+  },
+  "partial": {
+    "n": 8,
+    "exact": 2,
+    "normalized": 4
+  },
+  "visible": {
+    "n": 174,
+    "exact": 42,
+    "normalized": 72
+  }
+}

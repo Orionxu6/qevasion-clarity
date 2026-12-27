@@ -1,0 +1,27 @@
+{
+  "checked_splits": {
+    "qe_train_pairs": 1850,
+    "qe_val_pairs": 267,
+    "qe_test_pairs": 153,
+    "qe_pool_pairs": 2117,
+    "fine_ties": 33,
+    "coarse_no_majority": 2,
+    "coarse_fine_disagreement": 13,
+    "test_groups": 56,
+    "grouped_outer_folds": 5,
+    "prompt_budgets": 9,
+    "matched_source_splits": 3
+  },
+  "length_files": 8,
+  "readout_files": 17,
+  "qe_records": 16940,
+  "qe_runs": 55,
+  "wgm_records": 94600,
+  "wgm_runs": 55,
+  "ensemble_files": 5,
+  "oof_files": 19,
+  "natural_files": 42,
+  "natural_rows_per_file": 520,
+  "probe_files": 42,
+  "probe_rows_per_file": 162
+}

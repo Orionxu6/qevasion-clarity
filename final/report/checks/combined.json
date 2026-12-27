@@ -1,0 +1,17 @@
+{
+  "members": [
+    "single",
+    "dual",
+    "hier",
+    "p2_single",
+    "first",
+    "chunk",
+    "repeat"
+  ],
+  "rows": 3448,
+  "systems": 10,
+  "meta_models": 2,
+  "generalization_rows": 308,
+  "fold_passes": 35,
+  "max_outer_err": 5.551115123125783e-17
+}

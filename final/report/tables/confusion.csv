@@ -1,0 +1,496 @@
+name,seed,gold,pred,n
+majority,fixed,Clear Reply,Clear Reply,0
+majority,fixed,Clear Reply,Ambivalent,79
+majority,fixed,Clear Reply,Clear Non-Reply,0
+majority,fixed,Ambivalent,Clear Reply,0
+majority,fixed,Ambivalent,Ambivalent,206
+majority,fixed,Ambivalent,Clear Non-Reply,0
+majority,fixed,Clear Non-Reply,Clear Reply,0
+majority,fixed,Clear Non-Reply,Ambivalent,23
+majority,fixed,Clear Non-Reply,Clear Non-Reply,0
+tfidf_ng11_none,fixed,Clear Reply,Clear Reply,13
+tfidf_ng11_none,fixed,Clear Reply,Ambivalent,64
+tfidf_ng11_none,fixed,Clear Reply,Clear Non-Reply,2
+tfidf_ng11_none,fixed,Ambivalent,Clear Reply,25
+tfidf_ng11_none,fixed,Ambivalent,Ambivalent,180
+tfidf_ng11_none,fixed,Ambivalent,Clear Non-Reply,1
+tfidf_ng11_none,fixed,Clear Non-Reply,Clear Reply,5
+tfidf_ng11_none,fixed,Clear Non-Reply,Ambivalent,16
+tfidf_ng11_none,fixed,Clear Non-Reply,Clear Non-Reply,2
+tfidf_ng11_bal,fixed,Clear Reply,Clear Reply,21
+tfidf_ng11_bal,fixed,Clear Reply,Ambivalent,48
+tfidf_ng11_bal,fixed,Clear Reply,Clear Non-Reply,10
+tfidf_ng11_bal,fixed,Ambivalent,Clear Reply,57
+tfidf_ng11_bal,fixed,Ambivalent,Ambivalent,136
+tfidf_ng11_bal,fixed,Ambivalent,Clear Non-Reply,13
+tfidf_ng11_bal,fixed,Clear Non-Reply,Clear Reply,6
+tfidf_ng11_bal,fixed,Clear Non-Reply,Ambivalent,7
+tfidf_ng11_bal,fixed,Clear Non-Reply,Clear Non-Reply,10
+tfidf_ng12_none,fixed,Clear Reply,Clear Reply,11
+tfidf_ng12_none,fixed,Clear Reply,Ambivalent,68
+tfidf_ng12_none,fixed,Clear Reply,Clear Non-Reply,0
+tfidf_ng12_none,fixed,Ambivalent,Clear Reply,10
+tfidf_ng12_none,fixed,Ambivalent,Ambivalent,196
+tfidf_ng12_none,fixed,Ambivalent,Clear Non-Reply,0
+tfidf_ng12_none,fixed,Clear Non-Reply,Clear Reply,0
+tfidf_ng12_none,fixed,Clear Non-Reply,Ambivalent,21
+tfidf_ng12_none,fixed,Clear Non-Reply,Clear Non-Reply,2
+tfidf_ng12_bal,fixed,Clear Reply,Clear Reply,22
+tfidf_ng12_bal,fixed,Clear Reply,Ambivalent,51
+tfidf_ng12_bal,fixed,Clear Reply,Clear Non-Reply,6
+tfidf_ng12_bal,fixed,Ambivalent,Clear Reply,56
+tfidf_ng12_bal,fixed,Ambivalent,Ambivalent,140
+tfidf_ng12_bal,fixed,Ambivalent,Clear Non-Reply,10
+tfidf_ng12_bal,fixed,Clear Non-Reply,Clear Reply,7
+tfidf_ng12_bal,fixed,Clear Non-Reply,Ambivalent,9
+tfidf_ng12_bal,fixed,Clear Non-Reply,Clear Non-Reply,7
+lr_question,fixed,Clear Reply,Clear Reply,24
+lr_question,fixed,Clear Reply,Ambivalent,38
+lr_question,fixed,Clear Reply,Clear Non-Reply,17
+lr_question,fixed,Ambivalent,Clear Reply,49
+lr_question,fixed,Ambivalent,Ambivalent,115
+lr_question,fixed,Ambivalent,Clear Non-Reply,42
+lr_question,fixed,Clear Non-Reply,Clear Reply,6
+lr_question,fixed,Clear Non-Reply,Ambivalent,9
+lr_question,fixed,Clear Non-Reply,Clear Non-Reply,8
+lr_answer,fixed,Clear Reply,Clear Reply,21
+lr_answer,fixed,Clear Reply,Ambivalent,51
+lr_answer,fixed,Clear Reply,Clear Non-Reply,7
+lr_answer,fixed,Ambivalent,Clear Reply,42
+lr_answer,fixed,Ambivalent,Ambivalent,151
+lr_answer,fixed,Ambivalent,Clear Non-Reply,13
+lr_answer,fixed,Clear Non-Reply,Clear Reply,2
+lr_answer,fixed,Clear Non-Reply,Ambivalent,8
+lr_answer,fixed,Clear Non-Reply,Clear Non-Reply,13
+single_direct,13,Clear Reply,Clear Reply,17
+single_direct,13,Clear Reply,Ambivalent,59
+single_direct,13,Clear Reply,Clear Non-Reply,3
+single_direct,13,Ambivalent,Clear Reply,13
+single_direct,13,Ambivalent,Ambivalent,185
+single_direct,13,Ambivalent,Clear Non-Reply,8
+single_direct,13,Clear Non-Reply,Clear Reply,0
+single_direct,13,Clear Non-Reply,Ambivalent,11
+single_direct,13,Clear Non-Reply,Clear Non-Reply,12
+single_direct,42,Clear Reply,Clear Reply,20
+single_direct,42,Clear Reply,Ambivalent,54
+single_direct,42,Clear Reply,Clear Non-Reply,5
+single_direct,42,Ambivalent,Clear Reply,14
+single_direct,42,Ambivalent,Ambivalent,176
+single_direct,42,Ambivalent,Clear Non-Reply,16
+single_direct,42,Clear Non-Reply,Clear Reply,0
+single_direct,42,Clear Non-Reply,Ambivalent,7
+single_direct,42,Clear Non-Reply,Clear Non-Reply,16
+single_direct,87,Clear Reply,Clear Reply,42
+single_direct,87,Clear Reply,Ambivalent,33
+single_direct,87,Clear Reply,Clear Non-Reply,4
+single_direct,87,Ambivalent,Clear Reply,40
+single_direct,87,Ambivalent,Ambivalent,148
+single_direct,87,Ambivalent,Clear Non-Reply,18
+single_direct,87,Clear Non-Reply,Clear Reply,0
+single_direct,87,Clear Non-Reply,Ambivalent,8
+single_direct,87,Clear Non-Reply,Clear Non-Reply,15
+weighted_direct,13,Clear Reply,Clear Reply,48
+weighted_direct,13,Clear Reply,Ambivalent,27
+weighted_direct,13,Clear Reply,Clear Non-Reply,4
+weighted_direct,13,Ambivalent,Clear Reply,52
+weighted_direct,13,Ambivalent,Ambivalent,134
+weighted_direct,13,Ambivalent,Clear Non-Reply,20
+weighted_direct,13,Clear Non-Reply,Clear Reply,0
+weighted_direct,13,Clear Non-Reply,Ambivalent,4
+weighted_direct,13,Clear Non-Reply,Clear Non-Reply,19
+weighted_direct,42,Clear Reply,Clear Reply,47
+weighted_direct,42,Clear Reply,Ambivalent,28
+weighted_direct,42,Clear Reply,Clear Non-Reply,4
+weighted_direct,42,Ambivalent,Clear Reply,66
+weighted_direct,42,Ambivalent,Ambivalent,124
+weighted_direct,42,Ambivalent,Clear Non-Reply,16
+weighted_direct,42,Clear Non-Reply,Clear Reply,0
+weighted_direct,42,Clear Non-Reply,Ambivalent,7
+weighted_direct,42,Clear Non-Reply,Clear Non-Reply,16
+weighted_direct,87,Clear Reply,Clear Reply,55
+weighted_direct,87,Clear Reply,Ambivalent,20
+weighted_direct,87,Clear Reply,Clear Non-Reply,4
+weighted_direct,87,Ambivalent,Clear Reply,51
+weighted_direct,87,Ambivalent,Ambivalent,133
+weighted_direct,87,Ambivalent,Clear Non-Reply,22
+weighted_direct,87,Clear Non-Reply,Clear Reply,0
+weighted_direct,87,Clear Non-Reply,Ambivalent,4
+weighted_direct,87,Clear Non-Reply,Clear Non-Reply,19
+dual_direct,13,Clear Reply,Clear Reply,37
+dual_direct,13,Clear Reply,Ambivalent,38
+dual_direct,13,Clear Reply,Clear Non-Reply,4
+dual_direct,13,Ambivalent,Clear Reply,36
+dual_direct,13,Ambivalent,Ambivalent,154
+dual_direct,13,Ambivalent,Clear Non-Reply,16
+dual_direct,13,Clear Non-Reply,Clear Reply,0
+dual_direct,13,Clear Non-Reply,Ambivalent,9
+dual_direct,13,Clear Non-Reply,Clear Non-Reply,14
+dual_direct,42,Clear Reply,Clear Reply,42
+dual_direct,42,Clear Reply,Ambivalent,35
+dual_direct,42,Clear Reply,Clear Non-Reply,2
+dual_direct,42,Ambivalent,Clear Reply,41
+dual_direct,42,Ambivalent,Ambivalent,151
+dual_direct,42,Ambivalent,Clear Non-Reply,14
+dual_direct,42,Clear Non-Reply,Clear Reply,1
+dual_direct,42,Clear Non-Reply,Ambivalent,9
+dual_direct,42,Clear Non-Reply,Clear Non-Reply,13
+dual_direct,87,Clear Reply,Clear Reply,27
+dual_direct,87,Clear Reply,Ambivalent,48
+dual_direct,87,Clear Reply,Clear Non-Reply,4
+dual_direct,87,Ambivalent,Clear Reply,16
+dual_direct,87,Ambivalent,Ambivalent,173
+dual_direct,87,Ambivalent,Clear Non-Reply,17
+dual_direct,87,Clear Non-Reply,Clear Reply,0
+dual_direct,87,Clear Non-Reply,Ambivalent,6
+dual_direct,87,Clear Non-Reply,Clear Non-Reply,17
+dual_marginal,13,Clear Reply,Clear Reply,35
+dual_marginal,13,Clear Reply,Ambivalent,41
+dual_marginal,13,Clear Reply,Clear Non-Reply,3
+dual_marginal,13,Ambivalent,Clear Reply,34
+dual_marginal,13,Ambivalent,Ambivalent,154
+dual_marginal,13,Ambivalent,Clear Non-Reply,18
+dual_marginal,13,Clear Non-Reply,Clear Reply,0
+dual_marginal,13,Clear Non-Reply,Ambivalent,7
+dual_marginal,13,Clear Non-Reply,Clear Non-Reply,16
+dual_marginal,42,Clear Reply,Clear Reply,43
+dual_marginal,42,Clear Reply,Ambivalent,34
+dual_marginal,42,Clear Reply,Clear Non-Reply,2
+dual_marginal,42,Ambivalent,Clear Reply,44
+dual_marginal,42,Ambivalent,Ambivalent,147
+dual_marginal,42,Ambivalent,Clear Non-Reply,15
+dual_marginal,42,Clear Non-Reply,Clear Reply,0
+dual_marginal,42,Clear Non-Reply,Ambivalent,7
+dual_marginal,42,Clear Non-Reply,Clear Non-Reply,16
+dual_marginal,87,Clear Reply,Clear Reply,25
+dual_marginal,87,Clear Reply,Ambivalent,48
+dual_marginal,87,Clear Reply,Clear Non-Reply,6
+dual_marginal,87,Ambivalent,Clear Reply,16
+dual_marginal,87,Ambivalent,Ambivalent,173
+dual_marginal,87,Ambivalent,Clear Non-Reply,17
+dual_marginal,87,Clear Non-Reply,Clear Reply,0
+dual_marginal,87,Clear Non-Reply,Ambivalent,6
+dual_marginal,87,Clear Non-Reply,Clear Non-Reply,17
+fine_marginal,13,Clear Reply,Clear Reply,35
+fine_marginal,13,Clear Reply,Ambivalent,41
+fine_marginal,13,Clear Reply,Clear Non-Reply,3
+fine_marginal,13,Ambivalent,Clear Reply,31
+fine_marginal,13,Ambivalent,Ambivalent,162
+fine_marginal,13,Ambivalent,Clear Non-Reply,13
+fine_marginal,13,Clear Non-Reply,Clear Reply,0
+fine_marginal,13,Clear Non-Reply,Ambivalent,13
+fine_marginal,13,Clear Non-Reply,Clear Non-Reply,10
+fine_marginal,42,Clear Reply,Clear Reply,42
+fine_marginal,42,Clear Reply,Ambivalent,35
+fine_marginal,42,Clear Reply,Clear Non-Reply,2
+fine_marginal,42,Ambivalent,Clear Reply,41
+fine_marginal,42,Ambivalent,Ambivalent,158
+fine_marginal,42,Ambivalent,Clear Non-Reply,7
+fine_marginal,42,Clear Non-Reply,Clear Reply,0
+fine_marginal,42,Clear Non-Reply,Ambivalent,11
+fine_marginal,42,Clear Non-Reply,Clear Non-Reply,12
+fine_marginal,87,Clear Reply,Clear Reply,39
+fine_marginal,87,Clear Reply,Ambivalent,38
+fine_marginal,87,Clear Reply,Clear Non-Reply,2
+fine_marginal,87,Ambivalent,Clear Reply,28
+fine_marginal,87,Ambivalent,Ambivalent,166
+fine_marginal,87,Ambivalent,Clear Non-Reply,12
+fine_marginal,87,Clear Non-Reply,Clear Reply,1
+fine_marginal,87,Clear Non-Reply,Ambivalent,5
+fine_marginal,87,Clear Non-Reply,Clear Non-Reply,17
+hier_marginal,13,Clear Reply,Clear Reply,26
+hier_marginal,13,Clear Reply,Ambivalent,49
+hier_marginal,13,Clear Reply,Clear Non-Reply,4
+hier_marginal,13,Ambivalent,Clear Reply,26
+hier_marginal,13,Ambivalent,Ambivalent,165
+hier_marginal,13,Ambivalent,Clear Non-Reply,15
+hier_marginal,13,Clear Non-Reply,Clear Reply,0
+hier_marginal,13,Clear Non-Reply,Ambivalent,10
+hier_marginal,13,Clear Non-Reply,Clear Non-Reply,13
+hier_marginal,42,Clear Reply,Clear Reply,44
+hier_marginal,42,Clear Reply,Ambivalent,30
+hier_marginal,42,Clear Reply,Clear Non-Reply,5
+hier_marginal,42,Ambivalent,Clear Reply,36
+hier_marginal,42,Ambivalent,Ambivalent,138
+hier_marginal,42,Ambivalent,Clear Non-Reply,32
+hier_marginal,42,Clear Non-Reply,Clear Reply,0
+hier_marginal,42,Clear Non-Reply,Ambivalent,4
+hier_marginal,42,Clear Non-Reply,Clear Non-Reply,19
+hier_marginal,87,Clear Reply,Clear Reply,22
+hier_marginal,87,Clear Reply,Ambivalent,54
+hier_marginal,87,Clear Reply,Clear Non-Reply,3
+hier_marginal,87,Ambivalent,Clear Reply,17
+hier_marginal,87,Ambivalent,Ambivalent,181
+hier_marginal,87,Ambivalent,Clear Non-Reply,8
+hier_marginal,87,Clear Non-Reply,Clear Reply,0
+hier_marginal,87,Clear Non-Reply,Ambivalent,13
+hier_marginal,87,Clear Non-Reply,Clear Non-Reply,10
+first_direct,13,Clear Reply,Clear Reply,52
+first_direct,13,Clear Reply,Ambivalent,25
+first_direct,13,Clear Reply,Clear Non-Reply,2
+first_direct,13,Ambivalent,Clear Reply,55
+first_direct,13,Ambivalent,Ambivalent,140
+first_direct,13,Ambivalent,Clear Non-Reply,11
+first_direct,13,Clear Non-Reply,Clear Reply,0
+first_direct,13,Clear Non-Reply,Ambivalent,11
+first_direct,13,Clear Non-Reply,Clear Non-Reply,12
+first_direct,42,Clear Reply,Clear Reply,50
+first_direct,42,Clear Reply,Ambivalent,27
+first_direct,42,Clear Reply,Clear Non-Reply,2
+first_direct,42,Ambivalent,Clear Reply,46
+first_direct,42,Ambivalent,Ambivalent,153
+first_direct,42,Ambivalent,Clear Non-Reply,7
+first_direct,42,Clear Non-Reply,Clear Reply,0
+first_direct,42,Clear Non-Reply,Ambivalent,11
+first_direct,42,Clear Non-Reply,Clear Non-Reply,12
+first_direct,87,Clear Reply,Clear Reply,32
+first_direct,87,Clear Reply,Ambivalent,44
+first_direct,87,Clear Reply,Clear Non-Reply,3
+first_direct,87,Ambivalent,Clear Reply,24
+first_direct,87,Ambivalent,Ambivalent,170
+first_direct,87,Ambivalent,Clear Non-Reply,12
+first_direct,87,Clear Non-Reply,Clear Reply,0
+first_direct,87,Clear Non-Reply,Ambivalent,6
+first_direct,87,Clear Non-Reply,Clear Non-Reply,17
+chunk_direct,13,Clear Reply,Clear Reply,34
+chunk_direct,13,Clear Reply,Ambivalent,42
+chunk_direct,13,Clear Reply,Clear Non-Reply,3
+chunk_direct,13,Ambivalent,Clear Reply,20
+chunk_direct,13,Ambivalent,Ambivalent,173
+chunk_direct,13,Ambivalent,Clear Non-Reply,13
+chunk_direct,13,Clear Non-Reply,Clear Reply,0
+chunk_direct,13,Clear Non-Reply,Ambivalent,10
+chunk_direct,13,Clear Non-Reply,Clear Non-Reply,13
+chunk_direct,42,Clear Reply,Clear Reply,25
+chunk_direct,42,Clear Reply,Ambivalent,52
+chunk_direct,42,Clear Reply,Clear Non-Reply,2
+chunk_direct,42,Ambivalent,Clear Reply,26
+chunk_direct,42,Ambivalent,Ambivalent,166
+chunk_direct,42,Ambivalent,Clear Non-Reply,14
+chunk_direct,42,Clear Non-Reply,Clear Reply,2
+chunk_direct,42,Clear Non-Reply,Ambivalent,4
+chunk_direct,42,Clear Non-Reply,Clear Non-Reply,17
+chunk_direct,87,Clear Reply,Clear Reply,49
+chunk_direct,87,Clear Reply,Ambivalent,29
+chunk_direct,87,Clear Reply,Clear Non-Reply,1
+chunk_direct,87,Ambivalent,Clear Reply,52
+chunk_direct,87,Ambivalent,Ambivalent,142
+chunk_direct,87,Ambivalent,Clear Non-Reply,12
+chunk_direct,87,Clear Non-Reply,Clear Reply,0
+chunk_direct,87,Clear Non-Reply,Ambivalent,8
+chunk_direct,87,Clear Non-Reply,Clear Non-Reply,15
+repeat_direct,13,Clear Reply,Clear Reply,28
+repeat_direct,13,Clear Reply,Ambivalent,48
+repeat_direct,13,Clear Reply,Clear Non-Reply,3
+repeat_direct,13,Ambivalent,Clear Reply,25
+repeat_direct,13,Ambivalent,Ambivalent,173
+repeat_direct,13,Ambivalent,Clear Non-Reply,8
+repeat_direct,13,Clear Non-Reply,Clear Reply,0
+repeat_direct,13,Clear Non-Reply,Ambivalent,11
+repeat_direct,13,Clear Non-Reply,Clear Non-Reply,12
+repeat_direct,42,Clear Reply,Clear Reply,47
+repeat_direct,42,Clear Reply,Ambivalent,30
+repeat_direct,42,Clear Reply,Clear Non-Reply,2
+repeat_direct,42,Ambivalent,Clear Reply,46
+repeat_direct,42,Ambivalent,Ambivalent,149
+repeat_direct,42,Ambivalent,Clear Non-Reply,11
+repeat_direct,42,Clear Non-Reply,Clear Reply,0
+repeat_direct,42,Clear Non-Reply,Ambivalent,8
+repeat_direct,42,Clear Non-Reply,Clear Non-Reply,15
+repeat_direct,87,Clear Reply,Clear Reply,49
+repeat_direct,87,Clear Reply,Ambivalent,29
+repeat_direct,87,Clear Reply,Clear Non-Reply,1
+repeat_direct,87,Ambivalent,Clear Reply,54
+repeat_direct,87,Ambivalent,Ambivalent,140
+repeat_direct,87,Ambivalent,Clear Non-Reply,12
+repeat_direct,87,Clear Non-Reply,Clear Reply,0
+repeat_direct,87,Clear Non-Reply,Ambivalent,6
+repeat_direct,87,Clear Non-Reply,Clear Non-Reply,17
+answer_direct,13,Clear Reply,Clear Reply,32
+answer_direct,13,Clear Reply,Ambivalent,47
+answer_direct,13,Clear Reply,Clear Non-Reply,0
+answer_direct,13,Ambivalent,Clear Reply,29
+answer_direct,13,Ambivalent,Ambivalent,169
+answer_direct,13,Ambivalent,Clear Non-Reply,8
+answer_direct,13,Clear Non-Reply,Clear Reply,0
+answer_direct,13,Clear Non-Reply,Ambivalent,11
+answer_direct,13,Clear Non-Reply,Clear Non-Reply,12
+answer_direct,42,Clear Reply,Clear Reply,27
+answer_direct,42,Clear Reply,Ambivalent,49
+answer_direct,42,Clear Reply,Clear Non-Reply,3
+answer_direct,42,Ambivalent,Clear Reply,31
+answer_direct,42,Ambivalent,Ambivalent,156
+answer_direct,42,Ambivalent,Clear Non-Reply,19
+answer_direct,42,Clear Non-Reply,Clear Reply,4
+answer_direct,42,Clear Non-Reply,Ambivalent,6
+answer_direct,42,Clear Non-Reply,Clear Non-Reply,13
+answer_direct,87,Clear Reply,Clear Reply,23
+answer_direct,87,Clear Reply,Ambivalent,53
+answer_direct,87,Clear Reply,Clear Non-Reply,3
+answer_direct,87,Ambivalent,Clear Reply,25
+answer_direct,87,Ambivalent,Ambivalent,175
+answer_direct,87,Ambivalent,Clear Non-Reply,6
+answer_direct,87,Clear Non-Reply,Clear Reply,0
+answer_direct,87,Clear Non-Reply,Ambivalent,11
+answer_direct,87,Clear Non-Reply,Clear Non-Reply,12
+p0_single_direct,13,Clear Reply,Clear Reply,41
+p0_single_direct,13,Clear Reply,Ambivalent,34
+p0_single_direct,13,Clear Reply,Clear Non-Reply,4
+p0_single_direct,13,Ambivalent,Clear Reply,56
+p0_single_direct,13,Ambivalent,Ambivalent,136
+p0_single_direct,13,Ambivalent,Clear Non-Reply,14
+p0_single_direct,13,Clear Non-Reply,Clear Reply,1
+p0_single_direct,13,Clear Non-Reply,Ambivalent,8
+p0_single_direct,13,Clear Non-Reply,Clear Non-Reply,14
+p0_single_direct,42,Clear Reply,Clear Reply,49
+p0_single_direct,42,Clear Reply,Ambivalent,28
+p0_single_direct,42,Clear Reply,Clear Non-Reply,2
+p0_single_direct,42,Ambivalent,Clear Reply,50
+p0_single_direct,42,Ambivalent,Ambivalent,139
+p0_single_direct,42,Ambivalent,Clear Non-Reply,17
+p0_single_direct,42,Clear Non-Reply,Clear Reply,0
+p0_single_direct,42,Clear Non-Reply,Ambivalent,11
+p0_single_direct,42,Clear Non-Reply,Clear Non-Reply,12
+p0_single_direct,87,Clear Reply,Clear Reply,46
+p0_single_direct,87,Clear Reply,Ambivalent,30
+p0_single_direct,87,Clear Reply,Clear Non-Reply,3
+p0_single_direct,87,Ambivalent,Clear Reply,48
+p0_single_direct,87,Ambivalent,Ambivalent,142
+p0_single_direct,87,Ambivalent,Clear Non-Reply,16
+p0_single_direct,87,Clear Non-Reply,Clear Reply,0
+p0_single_direct,87,Clear Non-Reply,Ambivalent,8
+p0_single_direct,87,Clear Non-Reply,Clear Non-Reply,15
+p1_single_direct,13,Clear Reply,Clear Reply,26
+p1_single_direct,13,Clear Reply,Ambivalent,49
+p1_single_direct,13,Clear Reply,Clear Non-Reply,4
+p1_single_direct,13,Ambivalent,Clear Reply,24
+p1_single_direct,13,Ambivalent,Ambivalent,170
+p1_single_direct,13,Ambivalent,Clear Non-Reply,12
+p1_single_direct,13,Clear Non-Reply,Clear Reply,0
+p1_single_direct,13,Clear Non-Reply,Ambivalent,11
+p1_single_direct,13,Clear Non-Reply,Clear Non-Reply,12
+p1_single_direct,42,Clear Reply,Clear Reply,51
+p1_single_direct,42,Clear Reply,Ambivalent,28
+p1_single_direct,42,Clear Reply,Clear Non-Reply,0
+p1_single_direct,42,Ambivalent,Clear Reply,52
+p1_single_direct,42,Ambivalent,Ambivalent,142
+p1_single_direct,42,Ambivalent,Clear Non-Reply,12
+p1_single_direct,42,Clear Non-Reply,Clear Reply,1
+p1_single_direct,42,Clear Non-Reply,Ambivalent,8
+p1_single_direct,42,Clear Non-Reply,Clear Non-Reply,14
+p1_single_direct,87,Clear Reply,Clear Reply,42
+p1_single_direct,87,Clear Reply,Ambivalent,34
+p1_single_direct,87,Clear Reply,Clear Non-Reply,3
+p1_single_direct,87,Ambivalent,Clear Reply,42
+p1_single_direct,87,Ambivalent,Ambivalent,149
+p1_single_direct,87,Ambivalent,Clear Non-Reply,15
+p1_single_direct,87,Clear Non-Reply,Clear Reply,0
+p1_single_direct,87,Clear Non-Reply,Ambivalent,9
+p1_single_direct,87,Clear Non-Reply,Clear Non-Reply,14
+p2_single_direct,13,Clear Reply,Clear Reply,29
+p2_single_direct,13,Clear Reply,Ambivalent,45
+p2_single_direct,13,Clear Reply,Clear Non-Reply,5
+p2_single_direct,13,Ambivalent,Clear Reply,22
+p2_single_direct,13,Ambivalent,Ambivalent,170
+p2_single_direct,13,Ambivalent,Clear Non-Reply,14
+p2_single_direct,13,Clear Non-Reply,Clear Reply,2
+p2_single_direct,13,Clear Non-Reply,Ambivalent,11
+p2_single_direct,13,Clear Non-Reply,Clear Non-Reply,10
+p2_single_direct,42,Clear Reply,Clear Reply,37
+p2_single_direct,42,Clear Reply,Ambivalent,40
+p2_single_direct,42,Clear Reply,Clear Non-Reply,2
+p2_single_direct,42,Ambivalent,Clear Reply,42
+p2_single_direct,42,Ambivalent,Ambivalent,156
+p2_single_direct,42,Ambivalent,Clear Non-Reply,8
+p2_single_direct,42,Clear Non-Reply,Clear Reply,0
+p2_single_direct,42,Clear Non-Reply,Ambivalent,13
+p2_single_direct,42,Clear Non-Reply,Clear Non-Reply,10
+p2_single_direct,87,Clear Reply,Clear Reply,38
+p2_single_direct,87,Clear Reply,Ambivalent,39
+p2_single_direct,87,Clear Reply,Clear Non-Reply,2
+p2_single_direct,87,Ambivalent,Clear Reply,49
+p2_single_direct,87,Ambivalent,Ambivalent,148
+p2_single_direct,87,Ambivalent,Clear Non-Reply,9
+p2_single_direct,87,Clear Non-Reply,Clear Reply,0
+p2_single_direct,87,Clear Non-Reply,Ambivalent,9
+p2_single_direct,87,Clear Non-Reply,Clear Non-Reply,14
+scale_base_single_direct,13,Clear Reply,Clear Reply,23
+scale_base_single_direct,13,Clear Reply,Ambivalent,52
+scale_base_single_direct,13,Clear Reply,Clear Non-Reply,4
+scale_base_single_direct,13,Ambivalent,Clear Reply,19
+scale_base_single_direct,13,Ambivalent,Ambivalent,172
+scale_base_single_direct,13,Ambivalent,Clear Non-Reply,15
+scale_base_single_direct,13,Clear Non-Reply,Clear Reply,0
+scale_base_single_direct,13,Clear Non-Reply,Ambivalent,10
+scale_base_single_direct,13,Clear Non-Reply,Clear Non-Reply,13
+scale_base_single_direct,42,Clear Reply,Clear Reply,33
+scale_base_single_direct,42,Clear Reply,Ambivalent,43
+scale_base_single_direct,42,Clear Reply,Clear Non-Reply,3
+scale_base_single_direct,42,Ambivalent,Clear Reply,32
+scale_base_single_direct,42,Ambivalent,Ambivalent,159
+scale_base_single_direct,42,Ambivalent,Clear Non-Reply,15
+scale_base_single_direct,42,Clear Non-Reply,Clear Reply,1
+scale_base_single_direct,42,Clear Non-Reply,Ambivalent,10
+scale_base_single_direct,42,Clear Non-Reply,Clear Non-Reply,12
+scale_base_single_direct,87,Clear Reply,Clear Reply,40
+scale_base_single_direct,87,Clear Reply,Ambivalent,35
+scale_base_single_direct,87,Clear Reply,Clear Non-Reply,4
+scale_base_single_direct,87,Ambivalent,Clear Reply,48
+scale_base_single_direct,87,Ambivalent,Ambivalent,145
+scale_base_single_direct,87,Ambivalent,Clear Non-Reply,13
+scale_base_single_direct,87,Clear Non-Reply,Clear Reply,0
+scale_base_single_direct,87,Clear Non-Reply,Ambivalent,9
+scale_base_single_direct,87,Clear Non-Reply,Clear Non-Reply,14
+scale_large_single_direct,13,Clear Reply,Clear Reply,52
+scale_large_single_direct,13,Clear Reply,Ambivalent,27
+scale_large_single_direct,13,Clear Reply,Clear Non-Reply,0
+scale_large_single_direct,13,Ambivalent,Clear Reply,45
+scale_large_single_direct,13,Ambivalent,Ambivalent,147
+scale_large_single_direct,13,Ambivalent,Clear Non-Reply,14
+scale_large_single_direct,13,Clear Non-Reply,Clear Reply,4
+scale_large_single_direct,13,Clear Non-Reply,Ambivalent,9
+scale_large_single_direct,13,Clear Non-Reply,Clear Non-Reply,10
+scale_large_single_direct,42,Clear Reply,Clear Reply,45
+scale_large_single_direct,42,Clear Reply,Ambivalent,33
+scale_large_single_direct,42,Clear Reply,Clear Non-Reply,1
+scale_large_single_direct,42,Ambivalent,Clear Reply,41
+scale_large_single_direct,42,Ambivalent,Ambivalent,148
+scale_large_single_direct,42,Ambivalent,Clear Non-Reply,17
+scale_large_single_direct,42,Clear Non-Reply,Clear Reply,2
+scale_large_single_direct,42,Clear Non-Reply,Ambivalent,5
+scale_large_single_direct,42,Clear Non-Reply,Clear Non-Reply,16
+scale_mnli_single_direct,13,Clear Reply,Clear Reply,44
+scale_mnli_single_direct,13,Clear Reply,Ambivalent,35
+scale_mnli_single_direct,13,Clear Reply,Clear Non-Reply,0
+scale_mnli_single_direct,13,Ambivalent,Clear Reply,37
+scale_mnli_single_direct,13,Ambivalent,Ambivalent,158
+scale_mnli_single_direct,13,Ambivalent,Clear Non-Reply,11
+scale_mnli_single_direct,13,Clear Non-Reply,Clear Reply,3
+scale_mnli_single_direct,13,Clear Non-Reply,Ambivalent,9
+scale_mnli_single_direct,13,Clear Non-Reply,Clear Non-Reply,11
+scale_mnli_single_direct,42,Clear Reply,Clear Reply,51
+scale_mnli_single_direct,42,Clear Reply,Ambivalent,28
+scale_mnli_single_direct,42,Clear Reply,Clear Non-Reply,0
+scale_mnli_single_direct,42,Ambivalent,Clear Reply,41
+scale_mnli_single_direct,42,Ambivalent,Ambivalent,159
+scale_mnli_single_direct,42,Ambivalent,Clear Non-Reply,6
+scale_mnli_single_direct,42,Clear Non-Reply,Clear Reply,4
+scale_mnli_single_direct,42,Clear Non-Reply,Ambivalent,7
+scale_mnli_single_direct,42,Clear Non-Reply,Clear Non-Reply,12
+main_ensemble,fixed,Clear Reply,Clear Reply,49
+main_ensemble,fixed,Clear Reply,Ambivalent,28
+main_ensemble,fixed,Clear Reply,Clear Non-Reply,2
+main_ensemble,fixed,Ambivalent,Clear Reply,46
+main_ensemble,fixed,Ambivalent,Ambivalent,151
+main_ensemble,fixed,Ambivalent,Clear Non-Reply,9
+main_ensemble,fixed,Clear Non-Reply,Clear Reply,0
+main_ensemble,fixed,Clear Non-Reply,Ambivalent,11
+main_ensemble,fixed,Clear Non-Reply,Clear Non-Reply,12
+main_representative,fixed,Clear Reply,Clear Reply,32
+main_representative,fixed,Clear Reply,Ambivalent,44
+main_representative,fixed,Clear Reply,Clear Non-Reply,3
+main_representative,fixed,Ambivalent,Clear Reply,24
+main_representative,fixed,Ambivalent,Ambivalent,170
+main_representative,fixed,Ambivalent,Clear Non-Reply,12
+main_representative,fixed,Clear Non-Reply,Clear Reply,0
+main_representative,fixed,Clear Non-Reply,Ambivalent,6
+main_representative,fixed,Clear Non-Reply,Clear Non-Reply,17

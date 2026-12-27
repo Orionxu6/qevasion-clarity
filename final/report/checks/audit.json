@@ -1,0 +1,9 @@
+{
+  "train_runs": 125,
+  "training_files": 747,
+  "remaining": [],
+  "linear_and_direct_files": 118,
+  "max_allocated_MiB": 6843.6,
+  "total_job_hrs": 8.23366972222222,
+  "total_epochs": 568
+}

@@ -1,0 +1,16 @@
+{
+  "rows": 522,
+  "eligible": 341,
+  "usable": 296,
+  "unique_questions": 290,
+  "interviews": 40,
+  "symmetric_edges": 1233,
+  "seed": 20261227,
+  "fixed_answer_tokens": true,
+  "question_permutation": true,
+  "uid_order": "ac3df73abddeac3c36e68a35312046ca7ac9fa18ea586749d6e9582f79218558",
+  "models": 9,
+  "fits": 21,
+  "has_paraphrases": true,
+  "matched": 37
+}

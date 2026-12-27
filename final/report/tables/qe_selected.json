@@ -1,0 +1,104 @@
+{
+  "main": {
+    "model": "first",
+    "key": "direct",
+    "representative": 87,
+    "epoch": 2,
+    "representative_metrics": {
+      "accuracy": 0.711038961038961,
+      "macro_precision": 0.6251352813852814,
+      "macro_recall": 0.6564788147894837,
+      "macro_f1": 0.6301259859945306,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.5714285714285714,
+          "recall": 0.4050632911392405,
+          "f1": 0.4740740740740741,
+          "support": 79
+        },
+        "Ambivalent": {
+          "precision": 0.7727272727272727,
+          "recall": 0.8252427184466019,
+          "f1": 0.7981220657276995,
+          "support": 206
+        },
+        "Clear Non-Reply": {
+          "precision": 0.53125,
+          "recall": 0.7391304347826086,
+          "f1": 0.6181818181818182,
+          "support": 23
+        }
+      },
+      "confusion_matrix": [
+        [
+          32,
+          44,
+          3
+        ],
+        [
+          24,
+          170,
+          12
+        ],
+        [
+          0,
+          6,
+          17
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    },
+    "ensemble_metrics": {
+      "accuracy": 0.6883116883116883,
+      "macro_precision": 0.6107551487414188,
+      "macro_recall": 0.6250006679098696,
+      "macro_f1": 0.6158612612885476,
+      "per_class": {
+        "Clear Reply": {
+          "precision": 0.5157894736842106,
+          "recall": 0.620253164556962,
+          "f1": 0.5632183908045977,
+          "support": 79
+        },
+        "Ambivalent": {
+          "precision": 0.7947368421052632,
+          "recall": 0.7330097087378641,
+          "f1": 0.7626262626262627,
+          "support": 206
+        },
+        "Clear Non-Reply": {
+          "precision": 0.5217391304347826,
+          "recall": 0.5217391304347826,
+          "f1": 0.5217391304347826,
+          "support": 23
+        }
+      },
+      "confusion_matrix": [
+        [
+          49,
+          28,
+          2
+        ],
+        [
+          46,
+          151,
+          9
+        ],
+        [
+          0,
+          11,
+          12
+        ]
+      ],
+      "labels": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ]
+    }
+  }
+}

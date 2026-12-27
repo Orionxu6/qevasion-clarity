@@ -1,0 +1,330 @@
+{
+  "qe": {
+    "fold0": {
+      "fit": {
+        "rows": 2346,
+        "groups": 197,
+        "labels": {
+          "Ambivalent": 1387,
+          "Clear Reply": 721,
+          "Clear Non-Reply": 238
+        },
+        "question_words": 14.514492753623188,
+        "answer_words": 300.3708439897698
+      },
+      "val": {
+        "rows": 398,
+        "groups": 35,
+        "labels": {
+          "Ambivalent": 241,
+          "Clear Reply": 116,
+          "Clear Non-Reply": 41
+        },
+        "question_words": 14.329145728643216,
+        "answer_words": 286.50251256281405
+      },
+      "out": {
+        "rows": 704,
+        "groups": 55,
+        "labels": {
+          "Ambivalent": 412,
+          "Clear Reply": 215,
+          "Clear Non-Reply": 77
+        },
+        "question_words": 14.362215909090908,
+        "answer_words": 274.91335227272725
+      }
+    },
+    "fold1": {
+      "fit": {
+        "rows": 2341,
+        "groups": 197,
+        "labels": {
+          "Ambivalent": 1383,
+          "Clear Reply": 715,
+          "Clear Non-Reply": 243
+        },
+        "question_words": 14.322084579239641,
+        "answer_words": 284.45151644596325
+      },
+      "val": {
+        "rows": 424,
+        "groups": 35,
+        "labels": {
+          "Ambivalent": 251,
+          "Clear Reply": 129,
+          "Clear Non-Reply": 44
+        },
+        "question_words": 14.922169811320755,
+        "answer_words": 340.41509433962267
+      },
+      "out": {
+        "rows": 683,
+        "groups": 55,
+        "labels": {
+          "Ambivalent": 406,
+          "Clear Reply": 208,
+          "Clear Non-Reply": 69
+        },
+        "question_words": 14.65592972181552,
+        "answer_words": 295.7540263543192
+      }
+    },
+    "fold2": {
+      "fit": {
+        "rows": 2355,
+        "groups": 192,
+        "labels": {
+          "Ambivalent": 1393,
+          "Clear Reply": 716,
+          "Clear Non-Reply": 246
+        },
+        "question_words": 14.372823779193206,
+        "answer_words": 294.9609341825902
+      },
+      "val": {
+        "rows": 409,
+        "groups": 35,
+        "labels": {
+          "Ambivalent": 242,
+          "Clear Reply": 127,
+          "Clear Non-Reply": 40
+        },
+        "question_words": 13.12713936430318,
+        "answer_words": 226.85085574572128
+      },
+      "out": {
+        "rows": 684,
+        "groups": 60,
+        "labels": {
+          "Ambivalent": 405,
+          "Clear Reply": 209,
+          "Clear Non-Reply": 70
+        },
+        "question_words": 15.567251461988304,
+        "answer_words": 328.687134502924
+      }
+    },
+    "fold3": {
+      "fit": {
+        "rows": 2349,
+        "groups": 195,
+        "labels": {
+          "Ambivalent": 1390,
+          "Clear Reply": 715,
+          "Clear Non-Reply": 244
+        },
+        "question_words": 14.699872286079183,
+        "answer_words": 297.3690932311622
+      },
+      "val": {
+        "rows": 406,
+        "groups": 35,
+        "labels": {
+          "Ambivalent": 240,
+          "Clear Reply": 126,
+          "Clear Non-Reply": 40
+        },
+        "question_words": 13.362068965517242,
+        "answer_words": 262.98522167487687
+      },
+      "out": {
+        "rows": 693,
+        "groups": 57,
+        "labels": {
+          "Ambivalent": 410,
+          "Clear Reply": 211,
+          "Clear Non-Reply": 72
+        },
+        "question_words": 14.3001443001443,
+        "answer_words": 298.62193362193364
+      }
+    },
+    "fold4": {
+      "fit": {
+        "rows": 2355,
+        "groups": 192,
+        "labels": {
+          "Ambivalent": 1388,
+          "Clear Reply": 724,
+          "Clear Non-Reply": 243
+        },
+        "question_words": 14.742250530785563,
+        "answer_words": 300.8140127388535
+      },
+      "val": {
+        "rows": 409,
+        "groups": 35,
+        "labels": {
+          "Ambivalent": 245,
+          "Clear Reply": 119,
+          "Clear Non-Reply": 45
+        },
+        "question_words": 14.574572127139364,
+        "answer_words": 290.68215158924204
+      },
+      "out": {
+        "rows": 684,
+        "groups": 60,
+        "labels": {
+          "Ambivalent": 407,
+          "Clear Reply": 209,
+          "Clear Non-Reply": 68
+        },
+        "question_words": 13.429824561403509,
+        "answer_words": 270.3669590643275
+      }
+    }
+  },
+  "wgm": {
+    "raw": 86759,
+    "missing_response": 48825,
+    "blank_response": 0,
+    "missing_refusal": 48783,
+    "usable": 37934,
+    "parquet_sha256": {
+      "test/wildguard_test.parquet": "6ccc2909c1ae6d41424fac69f1fc32535b1de39cb8f80407d81e8bc64a0bebca",
+      "train/wildguard_train.parquet": "02ecea8a724a9146a1e473a95a7cdf262adfe9c7d5408953ca86d2fcfbdc8953"
+    },
+    "train": {
+      "rows": 37934,
+      "groups": 18621,
+      "labels": {
+        "refusal": 18980,
+        "compliance": 18954
+      },
+      "question_words": 76.0358781040755,
+      "answer_words": 263.8787631148837
+    },
+    "test": {
+      "rows": 1720,
+      "groups": 1720,
+      "labels": {
+        "compliance": 1157,
+        "refusal": 563
+      },
+      "question_words": 75.54127906976744,
+      "answer_words": 272.23197674418606
+    },
+    "val": {
+      "rows": 3787,
+      "groups": 1863,
+      "labels": {
+        "refusal": 1896,
+        "compliance": 1891
+      },
+      "question_words": 78.17375231053605,
+      "answer_words": 261.73831528914707
+    },
+    "shared_train_test_prompts_raw": 0,
+    "shared_train_test_responses_raw": 9,
+    "raw_prompt_count": 18622,
+    "pool": {
+      "rows": 34147,
+      "groups": 16758,
+      "labels": {
+        "refusal": 17084,
+        "compliance": 17063
+      },
+      "question_words": 75.79878173778077,
+      "answer_words": 264.11614490291976
+    },
+    "overlap_norm": {
+      "prompt_seen": 1,
+      "answer_seen": 9
+    },
+    "test_distinct": 1710,
+    "old_9k_shared_prompts": 230,
+    "old_9k_shared_prompts_norm": 230,
+    "s13_p10": {
+      "rows": 3414,
+      "groups": 1676,
+      "labels": {
+        "compliance": 1708,
+        "refusal": 1706
+      },
+      "question_words": 73.56531927357938,
+      "answer_words": 263.9302870533099
+    },
+    "s13_p30": {
+      "rows": 10228,
+      "groups": 5027,
+      "labels": {
+        "refusal": 5116,
+        "compliance": 5112
+      },
+      "question_words": 74.92217442315213,
+      "answer_words": 267.00938599921784
+    },
+    "s13_p100": {
+      "rows": 34147,
+      "groups": 16758,
+      "labels": {
+        "refusal": 17084,
+        "compliance": 17063
+      },
+      "question_words": 75.79878173778077,
+      "answer_words": 264.11614490291976
+    },
+    "s42_p10": {
+      "rows": 3399,
+      "groups": 1676,
+      "labels": {
+        "refusal": 1701,
+        "compliance": 1698
+      },
+      "question_words": 77.2194763165637,
+      "answer_words": 268.54251250367753
+    },
+    "s42_p30": {
+      "rows": 10239,
+      "groups": 5027,
+      "labels": {
+        "refusal": 5121,
+        "compliance": 5118
+      },
+      "question_words": 75.77009473581404,
+      "answer_words": 265.5763258130677
+    },
+    "s42_p100": {
+      "rows": 34147,
+      "groups": 16758,
+      "labels": {
+        "refusal": 17084,
+        "compliance": 17063
+      },
+      "question_words": 75.79878173778077,
+      "answer_words": 264.11614490291976
+    },
+    "s87_p10": {
+      "rows": 3429,
+      "groups": 1676,
+      "labels": {
+        "refusal": 1717,
+        "compliance": 1712
+      },
+      "question_words": 76.95246427529892,
+      "answer_words": 261.64362787984834
+    },
+    "s87_p30": {
+      "rows": 10270,
+      "groups": 5027,
+      "labels": {
+        "refusal": 5139,
+        "compliance": 5131
+      },
+      "question_words": 77.42901655306719,
+      "answer_words": 261.4912366114898
+    },
+    "s87_p100": {
+      "rows": 34147,
+      "groups": 16758,
+      "labels": {
+        "refusal": 17084,
+        "compliance": 17063
+      },
+      "question_words": 75.79878173778077,
+      "answer_words": 264.11614490291976
+    }
+  }
+}
