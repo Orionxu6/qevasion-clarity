@@ -1,22 +1,35 @@
-# 对话问答回避检测与跨场景迁移（QEvasion → WildGuardMix）
+# 政治访谈中的回答清晰度识别及其向拒答检测的迁移
 
-## [本次研究与复验结果](final/)
+**[期末论文对应的代码与结果](final/)** · [按论文表号查数据](final/README.md#按论文表号查数据) · [训练指南](final/GUIDE.md)
 
-相同回答下的不同子问题，模型能分清吗？从 [主结果和实验设计](final/README.md) 可查看九种设置的验证选择、访谈来源隔离、层级标签、长回答、模型规模、推断初始化和跨场景迁移。主要结果按固定划分和相同指标比较。训练池内的分折诊断与外部测试分别列出。
+给同一段回答换一个问题，模型还能判断对方有没有答清吗？本项目在 QEvasion 上识别回答清晰度，再用 WildGuardMix 检验访谈模型能否发现对话系统拒绝用户请求的情况。
 
-[清晰度结果](final/report/tables/qe_results.csv) · [拒答检测](final/report/tables/wgm.csv) · [计算资源](final/report/tables/compute_groups.csv) · [复现步骤](final/GUIDE.md)
+| 研究问题 | 主要发现 | 结果 |
+| --- | --- | --- |
+| 哪个模型最能判断回答清晰度？ | 按验证集选出的首窗双头在 308 题上取得 **0.6189** 的 Macro-F1。共用回答但标签不同的 56 对问题中，平均只有 8 对能同时判对。 | [表 6–7](final/report/tables/qe_results.csv) · [表 13](final/report/tables/natural.csv) |
+| 访谈分类器能直接识别拒答吗？ | 首窗双头直接迁移只找出 **35.6%** 的拒答。用目标标签微调通用模型后，拒答召回率达到 **97.9%**。 | [表 9 直接迁移](final/report/tables/zero_source.csv) · [表 9–10 目标训练](final/report/tables/wgm.csv) |
+| 九种策略如何帮助判断三类清晰度？ | 固定标准双头的预测，把同类策略概率相加，Macro-F1 从 **0.5438** 提高到 **0.5936**。 | [表 11](final/report/tables/readouts.csv) |
 
-用 Python 3.11 从仓库根目录执行 `python3 final/verify_report.py final/report`，即可离线复核文件摘要、混淆计数和分数。公开记录不含原始问答、逐题金标或模型权重。
+[课堂滑窗模型复验（表 12）](final/report/tables/seven_scores.csv) 单独报告。按访谈分组的 RoBERTa-large 只完成七折中的前三折，集成后清晰度头得 0.7262，同类概率求和得 0.7341。两项都在课程的 308 题上评估。
 
----
+## 离线核验
 
-## 早期版本
+下载或克隆仓库后，在**仓库根目录**运行以下命令。只需 Python 3.11 或更新版本的标准库，无需下载数据、安装训练环境或使用 GPU。
 
-以下保留首轮实验与原目录结构。复核本次工作请进入 [final](final/)。
+```bash
+python3 final/verify_report.py final/report
+```
+
+程序校验 144 个结果文件，复算混淆矩阵对应的指标并核对选模结果。成功时最后一行以 `PASS.` 开头。公开文件省略原始问答、逐题真实标签和模型权重。
+
+期末论文的训练脚本、配置和结果都在 [`final/`](final/) 中。根目录的 `run_all.sh`、`src/` 和 `results/` 对应首轮实验。
+
+<details>
+<summary>展开早期版本的实验说明、命令与结果</summary>
 
 深圳大学《自然语言处理》实验与期末大作业代码。任务：给定政治访谈中的问题 `question` 与回答 `interview_answer`，预测回答清晰度 `clarity_label`（Clear Reply / Ambivalent / Clear Non-Reply），并以 9 类回避策略 `evasion_label` 作为层级辅助标签；再用统一的 `text_a / text_b / label / group` 字段适配器迁移到 WildGuardMix 拒答检测。
 
-## 实验内容
+### 早期版 · 实验内容
 
 | 模块 | 说明 | 代码 |
 |---|---|---|
@@ -31,7 +44,7 @@
 | 字段适配器 | 每个数据集一个配置（`configs/datasets/*.json`：text_a/text_b/label/group 列名、标签映射、直接迁移映射），代码不变 | `src/adapter.py` |
 | 字段检查与误判分析 | 原始字段类型与缺失比例；10 个误判样本的 TF-IDF 权重分解、误差与长度、类别召回 | `src/profile_fields.py`, `src/error_analysis.py` |
 
-## 运行
+### 早期版 · 运行
 
 环境：Linux / WSL2 + NVIDIA GPU（实测 RTX 4070 12GB，驱动 560.94），需要 [uv](https://docs.astral.sh/uv/)。
 `env.sh` 默认设置 `HF_ENDPOINT=https://hf-mirror.com`，可直连 huggingface.co 时可改为官方地址。
@@ -46,7 +59,7 @@ bash repro_check.sh  # 复现性检查：重跑 TF-IDF 与一个 RoBERTa 种子�
 
 配置见 `configs/default.json`。所有随机种子固定（Python / NumPy / PyTorch），每个模型保存逐样本的 gold、预测与各类概率（`predictions_*.csv`）及 `metrics.json`。
 
-## 主要结果（RTX 4070，一次完整运行）
+### 早期版 · 主要结果（RTX 4070，一次完整运行）
 
 QEvasion 测试集（308 条）clarity 三分类：
 
@@ -72,15 +85,17 @@ WildGuardMix 拒答检测（test 1,720 条）Macro-F1：
 
 复现检查（`repro_check.sh`）：TF-IDF 两次完全一致（0.4208）；RoBERTa 单头 seed 42 两次为 0.5799 / 0.5835（GPU 算子非确定性）。
 
-## 结果文件
+### 早期版 · 结果文件
 
 - `results/tables/`：数据统计（表1）、总体性能（表3）、类别级结果（表4）、扩展实验、迁移对比（表7）
 - `results/figures/`：标签分布、长度分布、混淆矩阵等
 - `results/qevasion/*/metrics.json`、`results/transfer/*/metrics.json`
 
-## 参考
+### 早期版 · 参考
 
 - Thomas et al. (2024). "I Never Said That": A dataset, taxonomy and baselines on response clarity classification. Findings of EMNLP 2024.
 - Thomas et al. (2026). SemEval-2026 Task 6: CLARITY – Unmasking Political Question Evasions.
 - Stefan & Nisioi (2026). SG-UniBuc-NLP at SemEval-2026 Task 6: Multi-Head RoBERTa with Chunking for Long-Context Evasion Detection.
 - Han et al. (2024). WildGuard: Open One-Stop Moderation Tools for Safety Risks, Jailbreaks, and Refusals of LLMs.
+
+</details>
