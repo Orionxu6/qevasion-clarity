@@ -32,16 +32,19 @@ python3 verify_report.py report
 
 | 论文位置 | 文件与代码 | 在文件里找什么 |
 | --- | --- | --- |
-| 第 5–6 页，表 4–5、图 1 | [字段适配](src/adapter.py) · [标签映射](src/common.py) · [截断检查](report/checks/field_match.json) | `absent` 的 126 道题中，有 37 道仍能逐字匹配子问题，规范化后可匹配 54 道。 |
-| 第 7 页，表 6–7 | [验证选模](report/tables/validation_main.csv) · [测试及逐类指标](report/tables/qe_results.csv) · [来源对照](report/tables/source_comparisons.csv) | 选模找 `first` 和 `direct`，测试找 `first_direct`。三类编号 0、1、2 依次为明确回答、模糊回答、明确不答。来源对照比较 `clean_first_direct` 与 `matched_first_direct`。 |
-| 第 8 页，表 8 与规模对照 | [错例筛选代码](study/cases.py) · [各类混淆数](report/tables/confusion.csv) · [规模比较](report/tables/matched_scale.csv) | 五个错例取代表运行 `main_representative`，种子 87。Base、Large 和 Large-MNLI 的比较取 `block=all`、共同种子 13 和 42。 |
-| 第 9 页，表 9 | [直接迁移](report/tables/zero_source.csv) · [目标训练](report/tables/wgm.csv) | 两表均取 `block=all`。首窗双头取 `model=main`、`setting=first`。拒答召回率看 `r_1`。全量微调取 `w100_base` 和 `w100_warm`。 |
-| 第 9 页，表 10 | [标注量](report/tables/wgm.csv) · [初始化差值](report/tables/wgm_comparisons.csv) | 在 `block=all` 中按请求组比例 10%、30%、100% 比较 `warm` 与 `base`。差值列 `macro_delta` 用未取整的分数计算。 |
-| 第 10 页，表 11、图 2 | [固定模型的三种判决](report/tables/readouts.csv) | 取 `setting=dual`。比较 `decoder=max`、`sum`、`direct`。按九类选轮时清晰度头得 0.5851，表 6 按三类选轮得 0.5892。 |
-| 第 11 页，表 12、图 3 | [滑窗双头](study/seven_train.py) · [完成折号](report/tables/seven_schedule.csv) · [集成成绩](report/tables/seven_scores.csv) | 取 `source=external`、`model=full`、`block=all`。`arm=row` 按题分层，`arm=group` 按访谈分组。看 `coarse`、`hard`、`marginal` 三行。 |
-| 第 12 页，表 13 与适用范围 | [同答异问](report/tables/natural.csv) · [新访谈](report/tables/qe_slices.csv) | 两表取 `first_direct`。题对取 `split=test`、`condition=equal_prefix`，按 `same` 区分两问标签是否相同，读 `both_n` 和 `n`。新访谈取 `block=unseen_url`。 |
+| 第 5 页，表 4、图 1 | [字段适配](src/adapter.py) · [截断检查](report/checks/field_match.json) | `absent` 的 126 道题中，有 37 道仍能逐字匹配子问题，规范化后可匹配 54 道。 |
+| 第 6 页，图 2 | [词袋基线](src/tfidf.py) · [首窗双头](src/roberta.py) · [训练与预测](study/engine.py) | `first` 只读首窗。训练时同时预测清晰度和策略，最终用清晰度头给出三分类结果。 |
+| 第 7 页，表 5 | [标签映射](src/common.py) · [训练损失](study/engine.py) · [概率归并](study/readout.py) | 查看九种策略如何归入三类清晰度。`max` 先选最高概率策略再映射，`sum` 先合并同类策略概率再判决。 |
+| 第 8 页，表 6 | [九种候选](study/choice.py) · [训练参数](configs/default.json) · [选模记录](report/tables/choice_main.json) | `PRIMARY` 列出九组模型与判决方式。按种子 13、42、87 的验证 Macro-F1 均值选出 `first` 和 `direct`。 |
+| 第 9 页，表 7–8 | [验证选模](report/tables/validation_main.csv) · [测试及逐类指标](report/tables/qe_results.csv) · [来源对照](report/tables/source_comparisons.csv) | 选模找 `first` 和 `direct`，测试找 `first_direct`。三类编号 0、1、2 依次为明确回答、模糊回答、明确不答。来源对照比较 `clean_first_direct` 与 `matched_first_direct`。 |
+| 第 10 页，表 9 与规模对照 | [错例筛选代码](study/cases.py) · [各类混淆数](report/tables/confusion.csv) · [规模比较](report/tables/matched_scale.csv) | 五个错例取代表运行 `main_representative`，种子 87。Base、Large 和 Large-MNLI 的比较取 `block=all`、共同种子 13 和 42。 |
+| 第 11 页，表 10 | [直接迁移](report/tables/zero_source.csv) · [目标训练](report/tables/wgm.csv) | 两表均取 `block=all`。首窗双头取 `model=main`、`setting=first`。拒答召回率看 `r_1`。全量微调取 `w100_base` 和 `w100_warm`。 |
+| 第 11 页，表 11 | [标注量](report/tables/wgm.csv) · [初始化差值](report/tables/wgm_comparisons.csv) | 在 `block=all` 中按请求组比例 10%、30%、100% 比较 `warm` 与 `base`。差值列 `macro_delta` 用未取整的分数计算。 |
+| 第 12 页，表 12、图 3 | [固定模型的三种判决](report/tables/readouts.csv) | 取 `setting=dual`。比较 `decoder=max`、`sum`、`direct`。按九类选轮时清晰度头得 0.5851，表 7 按三类选轮得 0.5892。 |
+| 第 13 页，表 13、图 4 | [滑窗双头](study/seven_train.py) · [完成折号](report/tables/seven_schedule.csv) · [集成成绩](report/tables/seven_scores.csv) | 取 `source=external`、`model=full`、`block=all`。`arm=row` 按题分层，`arm=group` 按访谈分组。看 `coarse`、`hard`、`marginal` 三行。 |
+| 第 14 页，表 14 与适用范围 | [同答异问](report/tables/natural.csv) · [新访谈](report/tables/qe_slices.csv) | 两表取 `first_direct`。题对取 `split=test`、`condition=equal_prefix`，按 `same` 区分两问标签是否相同，读 `both_n` 和 `n`。新访谈取 `block=unseen_url`。 |
 
-**表 12 是探索性复验。** 文件中 `full` 表示读取全部窗口，`first` 表示只读取首窗。两种划分的 RoBERTa-large 均只完成七折中的第 1–3 折。按访谈分组后，三个模型的平均概率用于预测同一批 308 题。清晰度头得 **0.7262**，最高策略映射得 **0.6875**，同类概率求和得 **0.7341**。模型规模、窗口范围、训练划分和集成方式都与主实验不同。只有词袋完成全部七折，课程测试与竞赛盲测分开评价。
+**表 13 是探索性复验。** 文件中 `full` 表示读取全部窗口，`first` 表示只读取首窗。两种划分的 RoBERTa-large 均只完成七折中的第 1–3 折。按访谈分组后，三个模型的平均概率用于预测同一批 308 题。清晰度头得 **0.7262**，最高策略映射得 **0.6875**，同类概率求和得 **0.7341**。模型规模、窗口范围、训练划分和集成方式都与主实验不同。只有词袋完成全部七折，课程测试与竞赛盲测分开评价。
 
 ## 补充结果与复现细节
 

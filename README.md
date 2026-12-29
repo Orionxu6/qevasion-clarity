@@ -6,11 +6,11 @@
 
 | 研究问题 | 主要发现 | 结果 |
 | --- | --- | --- |
-| 哪个模型最能判断回答清晰度？ | 按验证集选出的首窗双头在 308 题上取得 **0.6189** 的 Macro-F1。共用回答但标签不同的 56 对问题中，平均只有 8 对能同时判对。 | [表 6–7](final/report/tables/qe_results.csv) · [表 13](final/report/tables/natural.csv) |
-| 访谈分类器能直接识别拒答吗？ | 首窗双头直接迁移只找出 **35.6%** 的拒答。用目标标签微调通用模型后，拒答召回率达到 **97.9%**。 | [表 9 直接迁移](final/report/tables/zero_source.csv) · [表 9–10 目标训练](final/report/tables/wgm.csv) |
-| 九种策略如何帮助判断三类清晰度？ | 固定标准双头的预测，把同类策略概率相加，Macro-F1 从 **0.5438** 提高到 **0.5936**。 | [表 11](final/report/tables/readouts.csv) |
+| 哪个模型最能判断回答清晰度？ | 按验证集选出的首窗双头在 308 题上取得 **0.6189** 的 Macro-F1。共用回答但标签不同的 56 对问题中，平均只有 8 对能同时判对。 | [表 7–8](final/report/tables/qe_results.csv) · [表 14](final/report/tables/natural.csv) |
+| 访谈分类器能直接识别拒答吗？ | 首窗双头直接迁移只找出 **35.6%** 的拒答。用目标标签微调通用模型后，拒答召回率达到 **97.9%**。 | [表 10 直接迁移](final/report/tables/zero_source.csv) · [表 10–11 目标训练](final/report/tables/wgm.csv) |
+| 九种策略如何帮助判断三类清晰度？ | 固定标准双头的预测，把同类策略概率相加，Macro-F1 从 **0.5438** 提高到 **0.5936**。 | [表 12](final/report/tables/readouts.csv) |
 
-[课堂滑窗模型复验（表 12）](final/report/tables/seven_scores.csv) 单独报告。按访谈分组的 RoBERTa-large 只完成七折中的前三折，集成后清晰度头得 0.7262，同类概率求和得 0.7341。两项都在课程的 308 题上评估。
+[课堂滑窗模型复验（表 13）](final/report/tables/seven_scores.csv) 单独报告。按访谈分组的 RoBERTa-large 只完成七折中的前三折，集成后清晰度头得 0.7262，同类概率求和得 0.7341。两项都在课程的 308 题上评估。
 
 ## 离线核验
 
